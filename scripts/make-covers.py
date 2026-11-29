@@ -30,6 +30,7 @@ ASSETS = ROOT / "content" / "assets"
 # slug -> source frame in content/assets/
 COVERS: dict[str, str] = {
     "area-trout-beginner-complete-guide": "area-trout-cover-src.jpg",
+    "area-trout-matsumoto-basics": "area-trout-matsumoto-cover-src.jpg",
     "bass-point-strategy": "bass-point-overhang.jpg",
     "chuzenji-opening-day-2026": "chuzenji-opening-day-first-fish.jpg",
     "chuzenji-bottomtap-spooning": "chuzenji-bottomtap-cover-src.jpg",
@@ -89,6 +90,7 @@ LEFT_CROP: dict[str, float] = {
 # caption without cutting the subject. The value shifts the crop window.
 TOP_OFFSET: dict[str, int] = {
     "area-trout-beginner-complete-guide": 45,
+    "area-trout-matsumoto-basics": -30,
     "chuzenji-x9-resolution": -23,
     "genkai-otoshikomi": -33,
     "hiramoto-7-stream-items": 40,
