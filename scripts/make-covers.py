@@ -30,6 +30,7 @@ ASSETS = ROOT / "content" / "assets"
 # slug -> source frame in content/assets/
 COVERS: dict[str, str] = {
     "area-trout-beginner-complete-guide": "area-trout-cover-src.jpg",
+    "area-trout-gravity": "area-trout-gravity-cover-src.jpg",
     "area-trout-matsumoto-basics": "area-trout-matsumoto-cover-src.jpg",
     "bass-point-strategy": "bass-point-overhang.jpg",
     "chuzenji-opening-day-2026": "chuzenji-opening-day-first-fish.jpg",
