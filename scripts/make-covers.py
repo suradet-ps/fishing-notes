@@ -32,6 +32,7 @@ COVERS: dict[str, str] = {
     "area-trout-beginner-complete-guide": "area-trout-cover-src.jpg",
     "area-trout-gravity": "area-trout-gravity-cover-src.jpg",
     "area-trout-matsumoto-basics": "area-trout-matsumoto-cover-src.jpg",
+    "area-trout-spoon-swamp": "area-trout-spoon-swamp-cover-src.jpg",
     "bass-point-strategy": "bass-point-overhang.jpg",
     "chuzenji-opening-day-2026": "chuzenji-opening-day-first-fish.jpg",
     "chuzenji-bottomtap-spooning": "chuzenji-bottomtap-cover-src.jpg",
