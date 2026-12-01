@@ -2229,6 +2229,34 @@ button {
     }
 }
 
+/* WebKit (Safari) applies letter-spacing between a Thai base character and
+   its combining vowel/tone mark, which can detach the mark from the base.
+   Keep Thai-bearing type untracked there; Chrome already handles the clusters
+   correctly and keeps the original display tracking. */
+@supports (hanging-punctuation: first) {
+    .article-title,
+    .hero-title,
+    .about-title,
+    .notfound-title,
+    .feature-title,
+    .story-card-title,
+    .nav-links .nav-link,
+    .eyebrow,
+    .article-top-meta,
+    .article-facts dt,
+    .hero-fact span,
+    .feature-badge,
+    .feature-kicker,
+    .feature-foot,
+    .story-card-kicker,
+    .article-footer-label,
+    .footer-label,
+    .footer-base p,
+    .video-kicker {
+        letter-spacing: normal;
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,
