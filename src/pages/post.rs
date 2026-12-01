@@ -7,7 +7,7 @@ use wasm_bindgen_futures::{JsFuture, spawn_local};
 
 use crate::components::{PostCard, cover_alt, cover_src, display_title, primary_tag};
 use crate::pages::not_found::NotFound;
-use crate::util::format_date;
+use crate::util::{format_date, scroll_to_top};
 use fishing_notes::content::Post;
 use fishing_notes::site;
 
@@ -211,7 +211,12 @@ pub fn Post() -> impl IntoView {
                                           .map(|t| view! { <span class="tag-chip static">{t}</span> })
                                           .collect::<Vec<_>>()}
                                   </div>
-                                  <a class="back-top" href="#main" rel="external">"↑ กลับด้านบน"</a>
+                                  <a class="back-top" href="#main" rel="external"
+                                      on:click=move |ev| {
+                                          ev.prevent_default();
+                                          scroll_to_top();
+                                      }
+                                  >"↑ กลับด้านบน"</a>
                               </footer>
                           </div>
                       </article>

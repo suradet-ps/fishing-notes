@@ -48,6 +48,14 @@ pub fn clear_pending_restore() {
   PENDING_RESTORE.set(None);
 }
 
+/// Scroll the current document back to its very top. Used by article
+/// "back to top" links so SPA hash navigation cannot leave the page in place.
+pub fn scroll_to_top() {
+  if let Some(window) = window() {
+    window.scroll_to_with_x_and_y(0.0, 0.0);
+  }
+}
+
 /// Fallback for a popstate that happens before the new view has mounted.
 pub fn restore_after_history_navigation() {
   if let Some(y) = PENDING_RESTORE.take()
