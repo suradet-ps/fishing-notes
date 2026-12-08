@@ -47,6 +47,7 @@ COVERS: dict[str, str] = {
     "fuefuki-snow-stream-minnowing": "fuefuki-cover-src.jpg",
     "genkai-otoshikomi": "genkai-opening.jpg",
     "hata-bakon-popper-call-up": "bakon-cover-src.jpg",
+    "hata-vibration-secrets": "vibsec-cover-src.jpg",
     "hiramoto-7-stream-items": "smith-7-items-belt.jpg",
     "hirose14-rock-shore-layers": "hirose14-rock-shore.jpg",
     "itou-honnami-snow-river": "itou-honnami-cover-src.jpg",
