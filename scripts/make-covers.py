@@ -55,6 +55,7 @@ COVERS: dict[str, str] = {
     "kansai-reservoir-lake-strategy-2026": "kansai-cover-src.jpg",
     "kuma-river-ayu": "kuma-ayu-anglers.jpg",
     "metal-vibration-day-game-guide": "ima-wade.jpg",
+    "mippi-autumn-eging": "mippi-eging-cover-src.jpg",
     "murata-baitcasting": "murata-bait-overhead2.jpg",
     "murata-spinning-casting": "murata-spin-overhead.jpg",
     "namiki-6-essentials": "namiki-big-fish.jpg",
