@@ -46,6 +46,7 @@ COVERS: dict[str, str] = {
     "eging-casting": "eging-casting-cast.jpg",
     "fuefuki-snow-stream-minnowing": "fuefuki-cover-src.jpg",
     "genkai-otoshikomi": "genkai-opening.jpg",
+    "hata-autumn-tn-strategy": "tn-autumn-cover-src.jpg",
     "hata-bakon-popper-call-up": "bakon-cover-src.jpg",
     "hata-vibration-secrets": "vibsec-cover-src.jpg",
     "hiramoto-7-stream-items": "smith-7-items-belt.jpg",
