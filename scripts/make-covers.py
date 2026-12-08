@@ -76,6 +76,7 @@ COVERS: dict[str, str] = {
     "tilapia-popper-koz": "tilapia-koz-fight.jpg",
     "tilapia-territory-okinawa": "tilapia-tb-catch.jpg",
     "timon-rhomy-higashiyama": "rhomy-opening.jpg",
+    "tomoko-sakamoto-boat-seabass": "tomoko-seabass-opening.jpg",
     "tsurihack-tada-maki-challenge": "tsurihack-sunset.jpg",
     "ueno-kanna-winter-hakosuchi": "hakosuchi-biha.jpg",
     "vibration-spring-summer": "vibration-ono-lineup.jpg",
