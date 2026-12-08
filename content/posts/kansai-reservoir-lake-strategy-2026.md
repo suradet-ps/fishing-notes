@@ -17,14 +17,6 @@ lang: th
 
 ![เวที Special Talk Show ของ DAIWA ในงาน Fishing Show Osaka 2026](assets/kansai-stage.jpg)
 
-```video
-src: assets/kansai-clip-intro.mp4
-poster: assets/kansai-clip-intro-poster.jpg
-title: เปิดเวที Kansai Reservoir & Lake
-caption: บรรยากาศเปิดเวที Special Talk Show ของ DAIWA ในงาน Fishing Show Osaka 2026 — สามโปรบาสคันไซขึ้นเวทีพูดคุยเรื่องสนามและอุปกรณ์
-muted: true
-```
-
 สามทหารเสือบนเวทีประกอบด้วย:
 1. **川村光大郎 (คาวามูระ โคทาโร่):** ปรมาจารย์แห่งสายตกปลาจากฝั่ง (オカッパリ - Okappari) ผู้ก่อตั้งแบรนด์ Bottomup และผู้มีสายตาแหลมคมในการอ่านกระแสน้ำในแม่น้ำสายใหญ่อย่างแม่น้ำโยโดะ
 2. **折金一樹 (โอริคาเนะ คาซึกิ หรือ "Orikin"):** ยอดฝีมือสายเรือเช่าและการแข่งขันในอ่างเก็บน้ำหุบเขา (Reservoir) ผู้เจนจัดเรื่องการอ่านโครงสร้างใต้น้ำด้วยโซนาร์
@@ -84,14 +76,6 @@ muted: true
 
 ![สไลด์ STEEZ SV LIGHT TW บนจอใหญ่ของเวที](assets/kansai-reel-slide.jpg)
 
-```video
-src: assets/kansai-clip-reel.mp4
-poster: assets/kansai-clip-reel-poster.jpg
-title: STEEZ SV LIGHT TW
-caption: ช่วงแนะนำ STEEZ SV LIGHT TW — สปูล 32 มม. และ shallow spool ที่ช่วยให้ตีเหยื่อเบาได้แม่นขึ้น
-muted: true
-```
-
 ### การลดขนาดสปูลสู่ 32 มม. และการบอกลา "PE Backing"
 จุดเปลี่ยนทางวิศวกรรมที่สำคัญที่สุดของรอกรุ่นนี้ คือการปรับลดขนาดเส้นผ่านศูนย์กลางของสปูลจากเดิม 34 มิลลิเมตร (ในรุ่นมาตรฐาน) ลงมาอยู่ที่ **32 มิลลิเมตร (SV LIGHT Spool)**
 
@@ -114,14 +98,6 @@ muted: true
 
 ![สไลด์คัน STEEZ Shore Competition และ Black Label](assets/kansai-rods.jpg)
 
-```video
-src: assets/kansai-clip-rods.mp4
-poster: assets/kansai-clip-rods-poster.jpg
-title: STEEZ Shore Competition และ Black Label
-caption: ช่วงแนะนำคัน STEEZ Shore Competition และ Black Label — คันยาวสำหรับ shore fishing และคันที่ไวขึ้นสำหรับงาน finesse
-muted: true
-```
-
 ### 4.1 ซีรีส์ STEEZ Shore Competition (SC)
 ผลงานการออกแบบร่วมกับ คาวามูระ โคทาโร่ ที่เน้นระยะแคสต์และการควบคุมเหยื่อจากริมตลิ่ง:
 - **SC S69UL KINGBOLT FINESSE SPEC 69 (Spinning):** ความยาว 6 ฟุต 9 นิ้ว รองรับเหยื่อ 0.45–7 กรัม ออกแบบมาเพื่อการเล่นเหยื่อ Finesse ร่วมกับ **สายถัก PE ขนาดเล็ก** คันที่ยาวขึ้นช่วยยกสายข้ามแนวหินริมตลิ่ง และส่งเหยื่อยางขนาดเล็กพุ่งข้ามแม่น้ำได้ระยะไกลลิบ
@@ -138,14 +114,6 @@ muted: true
 ## 5. นวัตกรรมเหยื่อยาง STEEZ QUAD PHOSE: อสูรกาย 4 โหมดแปลงร่าง
 
 ความตื่นเต้นบนเวทีพุ่งถึงขีดสุดเมื่อ ซาซากิ คัตสึยะ หยิบผลงานชิ้นเอกที่เขาใช้เวลาพัฒนาและทดสอบมาอย่างยาวนานออกมาสาธิต นั่นคือ **STEEZ QUAD PHOSE (ควอด โฟส)**
-
-```video
-src: assets/kansai-clip-worm.mp4
-poster: assets/kansai-clip-worm-poster.jpg
-title: STEEZ QUAD PHOSE
-caption: ช่วงพูดถึง STEEZ QUAD PHOSE — เวิร์ม 51 มม. ที่เปลี่ยนรูปได้ 4 โหมด และให้แรงดันน้ำมากกว่าขนาดตัว
-muted: true
-```
 
 ### ปรัชญาการออกแบบ: ตัวเล็กแต่ดันน้ำมหาศาล (Small Size, Massive Water Push)
 QUAD PHOSE มีความยาวลำตัวเพียง **51 มิลลิเมตร (ประมาณ 2 นิ้ว)** แต่ผลิตจากวัสดุ **อีลาสโตเมอร์เกรดพิเศษ (High-Floating Elastomer)** ที่มีความเหนียว ทนทาน ไม่ฉีกขาดง่าย และลอยน้ำสูง
@@ -212,14 +180,6 @@ QUAD PHOSE มีความยาวลำตัวเพียง **51 มิ
 เมื่อแสงไฟบนเวที Special Talk Show เริ่มหรี่ลง เสียงปรบมือของแฟน ๆ ตกปลาดังกึกก้องไปทั่วฮอลล์ Intex Osaka ภาพของสามโปรบาสชั้นนำที่ยืนเคียงข้างกัน สะท้อนถึงทิศทางใหม่ของวงการตกปลาแบสในปี 2026
 
 ![เวที Special Talk Show ช่วงปิดท้าย](assets/kansai-closing.jpg)
-
-```video
-src: assets/kansai-clip-closing.mp4
-poster: assets/kansai-clip-closing-poster.jpg
-title: ปิดท้ายเวที
-caption: ช่วงปิดท้าย Special Talk Show — สามโปรบาสคันไซสรุปมุมมองเรื่องสนามและอุปกรณ์
-muted: true
-```
 
 บทสรุปอันลึกซึ้งที่ทั้งสามคนฝากไว้ให้กับผู้ชม ไม่ใช่การโอ้อวดว่าอุปกรณ์รุ่นใหม่มีเทคโนโลยีที่ซับซ้อนเพียงใด หากแต่เป็นเรื่องของ **ความสัมพันธ์ระหว่างนักตกปลา อุปกรณ์ และผืนน้ำ**:
 
