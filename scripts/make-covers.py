@@ -66,6 +66,7 @@ COVERS: dict[str, str] = {
     "real-steel-steel-upper": "onuma-catch.jpg",
     "revonik-mogot-anatomy": "mogot-opening.jpg",
     "revonik-saramoa-just-right": "saramoa-lure.jpg",
+    "revonik-shindy-trembling-pause": "shindy-catch.jpg",
     "ridemarvel-switchback": "switchback-fight.jpg",
     "rivanyoro-feet-bite": "rivanyoro-catch.jpg",
     "sai-river-autumn-trout": "sai-opening.jpg",
