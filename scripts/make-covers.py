@@ -49,6 +49,7 @@ COVERS: dict[str, str] = {
     "hata-autumn-tn-strategy": "tn-autumn-cover-src.jpg",
     "hata-bakon-popper-call-up": "bakon-cover-src.jpg",
     "hata-drivil-80sf-escape-minnow": "drivil-lure.jpg",
+    "hata-tygan70-compact-pencil": "tygan70-cover-src.jpg",
     "hata-vibration-secrets": "vibsec-cover-src.jpg",
     "hiramoto-7-stream-items": "smith-7-items-belt.jpg",
     "hirose14-rock-shore-layers": "hirose14-rock-shore.jpg",
