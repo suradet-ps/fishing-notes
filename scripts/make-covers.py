@@ -48,6 +48,7 @@ COVERS: dict[str, str] = {
     "genkai-otoshikomi": "genkai-opening.jpg",
     "hata-autumn-tn-strategy": "tn-autumn-cover-src.jpg",
     "hata-bakon-popper-call-up": "bakon-cover-src.jpg",
+    "hata-drivil-80sf-escape-minnow": "drivil-lure.jpg",
     "hata-vibration-secrets": "vibsec-cover-src.jpg",
     "hiramoto-7-stream-items": "smith-7-items-belt.jpg",
     "hirose14-rock-shore-layers": "hirose14-rock-shore.jpg",
@@ -89,6 +90,7 @@ COVERS: dict[str, str] = {
 # the cinematic crop. The value is the fraction removed from the left edge.
 LEFT_CROP: dict[str, float] = {
     "daiwa-silver-creek-stream": 0.06,
+    "hata-drivil-80sf-escape-minnow": 0.06,
     "murata-baitcasting": 0.22,
     "murata-spinning-casting": 0.22,
     "timon-rhomy-higashiyama": 0.06,
@@ -101,6 +103,7 @@ TOP_OFFSET: dict[str, int] = {
     "area-trout-matsumoto-basics": -30,
     "chuzenji-x9-resolution": -23,
     "genkai-otoshikomi": -33,
+    "hata-drivil-80sf-escape-minnow": -20,
     "hiramoto-7-stream-items": 40,
     "rivanyoro-feet-bite": -34,
     "ueno-kanna-winter-hakosuchi": -55,
