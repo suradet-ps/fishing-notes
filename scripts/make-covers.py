@@ -35,6 +35,7 @@ COVERS: dict[str, str] = {
     "area-trout-spoon-swamp": "area-trout-spoon-swamp-cover-src.jpg",
     "bass-69cm-magnum-spoon": "bass-69cm-magnum-spoon-cover-src.jpg",
     "bass-point-strategy": "bass-point-overhang.jpg",
+    "beta-minnow-hidden-hook": "beta-cover-src.jpg",
     "chuzenji-opening-day-2026": "chuzenji-opening-day-first-fish.jpg",
     "chuzenji-bottomtap-spooning": "chuzenji-bottomtap-cover-src.jpg",
     "chuzenji-tinyklash-dark-hours": "chuzenji-opening.jpg",
@@ -109,6 +110,7 @@ LEFT_CROP: dict[str, float] = {
 TOP_OFFSET: dict[str, int] = {
     "area-trout-beginner-complete-guide": 45,
     "area-trout-matsumoto-basics": -30,
+    "beta-minnow-hidden-hook": -116,
     "chuzenji-x9-resolution": -23,
     "genkai-otoshikomi": -33,
     "hata-drivil-80sf-escape-minnow": -20,
