@@ -90,3 +90,7 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+        with:
+          # The site is large (many stills and short clips). GitHub Pages can
+          # spend more than the default 10 minutes syncing the artifact.
+          timeout: 1800000
