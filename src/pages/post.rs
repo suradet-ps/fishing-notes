@@ -199,6 +199,7 @@ pub fn Post() -> impl IntoView {
                                           .collect::<Vec<_>>();
                                       let type_chips = lure_types
                                           .iter()
+                                          .filter(|slug| !families.iter().any(|family| family == *slug))
                                           .map(|slug| {
                                               let label = taxonomy::type_label(slug).to_string();
                                               view! { <span class="tag-chip static">{label}</span> }

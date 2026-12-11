@@ -394,6 +394,10 @@ pub const TECHNIQUES: &[Technique] = &[
     slug: "power",
     label: "พาวเวอร์",
   },
+  Technique {
+    slug: "paint",
+    label: "พ่นสี/เพนต์",
+  },
 ];
 
 pub fn family(slug: &str) -> Option<&'static Family> {
