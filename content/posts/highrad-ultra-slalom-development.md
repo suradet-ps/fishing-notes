@@ -3,6 +3,10 @@ title: "จากต้นแบบ 3D ถึงปลาตัวแรก: บ
 date: "2026-11-27"
 description: "เจาะลึกเบื้องหลังการสร้างแบรนด์เหยื่อปลอม HIGH RAD ของ ทาคาฮาชิ ยูสุเกะ จากพิมพ์เขียว 3D สู่การพัฒนา Ultra Slalom 120S เหยื่อ S-Slalom กว้างพิเศษผสานคีลภายนอก และบันทึกประวัติศาสตร์ปลาคุโรไดไซส์ยักษ์ที่เข้าชาร์จกลางแดดเที่ยง ณ สะพานไม้ทาเตยามะ จังหวัดชิบะ"
 tags: ["HIGH RAD", "Ultra Slalom", "ทาคาฮาชิ ยูสุเกะ", "ซีบาส", "เหยื่อปลอม", "พัฒนาสินค้า", "ญี่ปุ่น", "RAD FISHING"]
+lure_family: ["minnow"]
+lure_type: ["minnow"]
+target: ["seabass"]
+technique: ["steady-retrieve"]
 author: "suradet-ps"
 lang: th
 ---

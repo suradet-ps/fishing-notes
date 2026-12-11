@@ -3,6 +3,10 @@ title: 'Real Steel กับ Steel Upper: สองบุคลิกของ m
 date: "2026-08-19"
 description: 'เจาะลึกยุทธวิธีตกปลากะพงขาว (ซีบาส) กลางวันในลุ่มน้ำคิตาคามิ จาก โอนุมะ มาซายะ (Masaya Onuma) แห่งค่าย DAIWA กับการเปรียบเทียบสองขั้วของเหยื่อไวบ์เรชันโลหะ: Real Steel สายพาวเวอร์ค้นหาเร็ว ปะทะ Steel Upper สายฟิเนสส์สั่นเบาผ่าแรงกดดัน พร้อมกฎลดขนาดก่อนเปลี่ยนสี'
 tags: ['ซีบาส', 'ไวเบรชัน', 'เหยื่อปลอม', 'เทคนิค', 'DAIWA']
+lure_family: ["vibration"]
+lure_type: ["metal-vibe"]
+target: ["seabass"]
+technique: ["lift-fall"]
 author: "suradet-ps"
 lang: th
 ---

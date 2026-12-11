@@ -49,6 +49,14 @@ pub struct Frontmatter {
   pub date: String,
   pub description: String,
   pub tags: Vec<String>,
+  /// Canonical lure family slugs (see `taxonomy::FAMILIES`).
+  pub lure_family: Vec<String>,
+  /// Canonical lure subtype slugs (see `taxonomy::TYPES`).
+  pub lure_type: Vec<String>,
+  /// Canonical target slugs (see `taxonomy::TARGETS`).
+  pub target: Vec<String>,
+  /// Canonical technique slugs (see `taxonomy::TECHNIQUES`).
+  pub technique: Vec<String>,
   pub author: Option<String>,
   /// Optional cover image reference (`assets/<name>.jpg`). When absent, the
   /// loader looks for `assets/<slug>-cover.jpg`, then the first image in the
@@ -225,6 +233,14 @@ struct Raw {
   #[serde(default)]
   tags: Vec<String>,
   #[serde(default)]
+  lure_family: Vec<String>,
+  #[serde(default)]
+  lure_type: Vec<String>,
+  #[serde(default)]
+  target: Vec<String>,
+  #[serde(default)]
+  technique: Vec<String>,
+  #[serde(default)]
   author: Option<String>,
   #[serde(default)]
   cover: Option<String>,
@@ -239,6 +255,18 @@ struct Raw {
   /// source of truth for the known key set.
   #[serde(flatten)]
   unknown: std::collections::BTreeMap<String, serde::de::IgnoredAny>,
+}
+
+/// Keep the first occurrence of every string, preserving author order.
+fn dedupe(values: Vec<String>) -> Vec<String> {
+  let mut seen = std::collections::HashSet::new();
+  let mut out = Vec::with_capacity(values.len());
+  for value in values {
+    if seen.insert(value.clone()) {
+      out.push(value);
+    }
+  }
+  out
 }
 
 /// Split a post file into frontmatter and body, validating both.
@@ -278,9 +306,11 @@ pub fn parse(raw: &str) -> Result<Parsed, FrontmatterError> {
     body = stripped.to_string();
   }
 
-  let mut tags = raw_meta.tags;
-  let mut seen = std::collections::HashSet::new();
-  tags.retain(|t| seen.insert(t.clone()));
+  let tags = dedupe(raw_meta.tags);
+  let lure_family = dedupe(raw_meta.lure_family);
+  let lure_type = dedupe(raw_meta.lure_type);
+  let target = dedupe(raw_meta.target);
+  let technique = dedupe(raw_meta.technique);
 
   let slug = raw_meta
     .slug
@@ -293,6 +323,10 @@ pub fn parse(raw: &str) -> Result<Parsed, FrontmatterError> {
       date,
       description: raw_meta.description,
       tags,
+      lure_family,
+      lure_type,
+      target,
+      technique,
       author: raw_meta.author,
       cover: raw_meta.cover,
       lang,
@@ -658,6 +692,18 @@ mod tests {
     assert_eq!(parse(raw).unwrap().meta.tags, vec!["rust", "wasm"]);
   }
 
+  #[test]
+  fn structured_lure_fields_are_parsed_and_deduplicated() {
+    let raw = "---\ntitle: \"Hello\"\ndate: \"2026-08-29\"\n\
+               lure_family: [spoon, spoon]\nlure_type: [spoon, micro-spoon]\n\
+               target: [trout, trout]\ntechnique: [lift-fall]\n---\nBody";
+    let meta = parse(raw).unwrap().meta;
+    assert_eq!(meta.lure_family, vec!["spoon"]);
+    assert_eq!(meta.lure_type, vec!["spoon", "micro-spoon"]);
+    assert_eq!(meta.target, vec!["trout"]);
+    assert_eq!(meta.technique, vec!["lift-fall"]);
+  }
+
   fn counts(entries: &[(&str, usize)]) -> std::collections::HashMap<String, usize> {
     entries.iter().map(|(k, v)| (k.to_string(), *v)).collect()
   }
@@ -668,6 +714,10 @@ mod tests {
       date: date.to_string(),
       description: "A description".to_string(),
       tags: tags.iter().map(|t| t.to_string()).collect(),
+      lure_family: Vec::new(),
+      lure_type: Vec::new(),
+      target: Vec::new(),
+      technique: Vec::new(),
       author: None,
       cover: None,
       lang: Lang::Th,

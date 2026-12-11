@@ -1,5 +1,6 @@
 //! Emit one static `dist/post/<slug>/index.html` per published post, plus
-//! `dist/about/index.html`.
+//! `dist/about`, `dist/lures`, and one `dist/lure/<family>/index.html` per
+//! taxonomy family.
 //!
 //! GitHub Pages (and Facebook's crawler) only serve files that physically
 //! exist, so a history-mode SPA route like `/post/<slug>` would otherwise hit
@@ -18,6 +19,7 @@ use std::path::Path;
 
 use fishing_notes::content::load_posts;
 use fishing_notes::site;
+use fishing_notes::taxonomy;
 use fishing_notes::xml;
 
 fn main() {
@@ -46,6 +48,7 @@ fn main() {
   }
 
   write_about(&template);
+  write_lures(&template);
 }
 
 /// Emit a real 200 page for `/about` so crawlers and share cards do not see
@@ -56,6 +59,37 @@ fn write_about(template: &str) {
   let url = format!("{}/about", site::SITE_URL);
   let page = render(template, "เกี่ยวกับ", description, &url, "website", None);
   let dir = Path::new("dist").join("about");
+  fs::create_dir_all(&dir).unwrap_or_else(|e| panic!("cannot create {}: {e}", dir.display()));
+  let path = dir.join("index.html");
+  fs::write(&path, page).unwrap_or_else(|e| panic!("cannot write {}: {e}", path.display()));
+  println!("post_build: wrote {}", path.display());
+}
+
+/// Emit `/lures` plus one static shell for every family in the taxonomy. The
+/// page itself is rendered by the SPA; the files exist so direct links and
+/// crawlers get a 200 response with the correct title and share metadata.
+fn write_lures(template: &str) {
+  let url = format!("{}/lures", site::SITE_URL);
+  let page = render(
+    template,
+    "หมวดเหยื่อ",
+    "เลือกอ่านบทความตามประเภทเหยื่อปลอม — สปูน มินน่อว์ แคร้งค์เบท เมทัลไวเบรชัน เหยื่อผิวน้ำ จิก ซอฟต์พลาสติก อีจิ และอื่น ๆ",
+    &url,
+    "website",
+    None,
+  );
+  write_page("lures", &page);
+
+  for family in taxonomy::FAMILIES {
+    let url = format!("{}/lure/{}", site::SITE_URL, family.slug);
+    let title = format!("หมวดเหยื่อ: {}", family.label);
+    let page = render(template, &title, family.blurb, &url, "website", None);
+    write_page(&format!("lure/{}", family.slug), &page);
+  }
+}
+
+fn write_page(relative: &str, page: &str) {
+  let dir = Path::new("dist").join(relative);
   fs::create_dir_all(&dir).unwrap_or_else(|e| panic!("cannot create {}: {e}", dir.display()));
   let path = dir.join("index.html");
   fs::write(&path, page).unwrap_or_else(|e| panic!("cannot write {}: {e}", path.display()));

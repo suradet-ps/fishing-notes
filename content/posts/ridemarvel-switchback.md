@@ -3,6 +3,10 @@ title: "สปูนแบนที่ต้องนับแปด: RIDEMARVEL
 date: "2025-04-09"
 description: "เจาะลึกปรัชญาและศาสตร์แห่งสปูนสไลด์ RIDEMARVEL Switchback โดย โยดะ โทโมมิ กูรูผู้สั่งสมประสบการณ์กว่า 25 ปี ณ มิยางิ แองเกลอร์ส วิลเลจ ถอดรหัสการปล่อยให้น้ำไหลผ่าน การว่ายแบบยืนตัว (Tachioyogi) จังหวะนับแปด และการแตะปลายคันปลุกปลาเคี่ยว"
 tags: ["เทราต์", "เหยื่อปลอม", "เทคนิค", "มือใหม่", "ญี่ปุ่น"]
+lure_family: ["spoon"]
+lure_type: ["spoon"]
+target: ["trout"]
+technique: ["countdown"]
 author: "suradet-ps"
 lang: th
 ---

@@ -3,6 +3,10 @@ title: "สองแกนแห่งการหลอกล่อ: ตำร�
 date: "2025-12-16"
 description: "เจาะลึกศาสตร์มิโนนิ่งแห่งสังเวียน Area Trout ณ บ่อ ZERO ศูนย์อิวานะแห่งญี่ปุ่น จังหวัดกุนมะ โดย คาโดซาวะ ยาสุฮิโระ (TIMON) ถอดรหัสพฤติกรรมปลาสี (Iro-mono) กับการเคลื่อนที่แนวนอนของ SLIDON 60F และการเปลี่ยนแกนสายตาสู่แนวดิ่งด้วย TC Reigen เพื่อปลดล็อกปลาเคี่ยว"
 tags: ["Area Trout", "มิโนนิ่ง", "สไลด์น", "TC เรเกน", "ปลาสี", "เทคนิค", "ญี่ปุ่น", "ศูนย์อิวานะ", "TIMON"]
+lure_family: ["minnow"]
+lure_type: ["minnow", "jerkbait"]
+target: ["trout"]
+technique: ["jerking"]
 author: "suradet-ps"
 lang: th
 ---

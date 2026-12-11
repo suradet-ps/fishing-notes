@@ -3,6 +3,10 @@ title: "เหยื่อใบพัดตัวเดียว ตีแล�
 date: "2020-06-21"
 description: "คู่มือตกปลาแบสในบ่อดินธรรมชาติ (Noyike) ด้วย ZAPPU Bredy สรุปเทคนิคจากโปร ฮาตะ ทาคุมะ (Hata Takuma) ตั้งแต่โครงสร้างเหยื่อไมโครอันเดอร์สปิน การประกอบหนอนยางไม่ให้ติดสวะ การนับวิถีจม และการกรอช้ากระตุ้นปลาเขี้ยว"
 tags: ["แบส", "มือใหม่", "เหยื่อปลอม", "บ่อธรรมชาติ", "เทคนิค", "Bredy", "Noyike", "โปรญี่ปุ่น"]
+lure_family: ["spinnerbait"]
+lure_type: ["spinnerbait"]
+target: ["bass"]
+technique: ["steady-retrieve"]
 author: "suradet-ps"
 lang: th
 ---

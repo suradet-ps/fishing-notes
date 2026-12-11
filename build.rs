@@ -9,6 +9,10 @@ mod frontmatter;
 #[allow(dead_code)]
 mod site;
 
+#[path = "src/taxonomy.rs"]
+#[allow(dead_code)]
+mod taxonomy;
+
 #[path = "src/xml.rs"]
 mod xml;
 
@@ -55,6 +59,19 @@ fn main() {
       .unwrap_or_else(|e| panic!("invalid frontmatter in {}: {e}", path.display()));
     for warning in &parsed.warnings {
       eprintln!("warning: {}: {warning}", path.display());
+    }
+    let taxonomy_warnings = taxonomy::validate(
+      &parsed.meta.lure_family,
+      &parsed.meta.lure_type,
+      &parsed.meta.target,
+      &parsed.meta.technique,
+    );
+    if !taxonomy_warnings.is_empty() {
+      panic!(
+        "invalid taxonomy in {}: {}",
+        path.display(),
+        taxonomy_warnings.join("; ")
+      );
     }
     // A markdown image that points into `content/assets/` but has no file to
     // resolve to would ship a broken image; fail the build loudly instead.
@@ -187,6 +204,13 @@ fn write_sitemap(manifest: &str, posts: &[Published]) {
   let root = xml::escape(site::SITE_URL);
   out.push_str(&format!("  <url><loc>{root}/</loc></url>\n"));
   out.push_str(&format!("  <url><loc>{root}/about</loc></url>\n"));
+  out.push_str(&format!("  <url><loc>{root}/lures</loc></url>\n"));
+  for family in taxonomy::FAMILIES {
+    out.push_str(&format!(
+      "  <url><loc>{root}/lure/{}</loc></url>\n",
+      xml::escape(family.slug)
+    ));
+  }
   for post in posts {
     out.push_str(&format!(
       "  <url><loc>{root}/post/{}</loc><lastmod>{}</lastmod></url>\n",

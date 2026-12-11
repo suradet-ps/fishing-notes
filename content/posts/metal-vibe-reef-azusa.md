@@ -3,6 +3,10 @@ title: "METAL VIBE บนแนวปะการัง: 4 จังหวะ Li
 date: "2021-08-08"
 description: "สรุปวิธีใช้ 鉄板バイブ (Metal Vibration) จากคลิป AZUSA — ตีถึงพื้น ยก 2–3 ครั้ง ปล่อย Curve Fall หรือ Free Fall พร้อมสเปก 10g/20g ตะขอเดี่ยว และแท็กเกิล FIDELITY Voodoo 78 + Twin Power XD 4000HG"
 tags: ["metal vibration", "鉄板バイブ", "AZUSA", "Fishing Gang", "เทคนิค", "โอกินาวะ"]
+lure_family: ["vibration"]
+lure_type: ["metal-vibe"]
+target: ["saltwater"]
+technique: ["lift-fall"]
 author: "suradet-ps"
 lang: th
 ---

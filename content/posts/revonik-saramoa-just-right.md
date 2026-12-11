@@ -3,6 +3,10 @@ title: "SaraMoa: แคร้งค์เบทที่ \"พอดี\" — �
 date: "2024-12-06"
 description: "เจาะลึก REVONIK SaraMoa (58 มม. 8.5 ก.) แคร้งค์เบททรงฟลัตไซด์ชาดที่คาโตะ เซจิ ออกแบบให้ \"พอดี\" ตั้งแต่ลิปกึ่งสี่เหลี่ยม บอดี้ผนังบาง และสองรุ่น Normal กับ High Float (7.2 ก.) คู่ชุด Poison Glorious 168ML-LM ไปจนถึงกลยุทธ์ค้นหาปลาเร็วแล้วชะลอที่เขื่อนโนมุระจากฮาตะ ทาคุมะ"
 tags: ["แคร้งค์เบท", "SaraMoa", "REVONIK", "เทคนิค", "โปรญี่ปุ่น"]
+lure_family: ["crankbait"]
+lure_type: ["squarebill"]
+target: ["bass"]
+technique: ["steady-retrieve"]
 author: "suradet-ps"
 lang: th
 ---

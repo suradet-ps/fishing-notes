@@ -3,6 +3,10 @@ title: "EGING เปิดฤดูกาล: บทเรียนตกปล�
 date: "2026-09-27"
 description: "คู่มืออีจิ้ง 33 นาทีจากมิปปี้ 秋丸美帆 ตั้งแต่ชุด Daiwa Emeraldas X IL 83ML + Emeraldas AIR LT2500S, สาย ZinBay CATCHIRO 0.6 และลีดเดอร์ PBT ALTERANZA 1.5, การเลือกอีจิ 2.5–3.0 กับแบบ Slow ตามแนวโขดหิน ไปจนถึงการอ่านอาการสายตอน Fall และวิธีแล่ซาซิมิหมึกหอม"
 tags: ["อีจิ้ง", "ตกปลาหมึก", "หมึกหอม", "เทคนิค", "โปรญี่ปุ่น", "Daiwa"]
+lure_family: ["egi"]
+lure_type: ["egi"]
+target: ["squid"]
+technique: ["basics"]
 author: "suradet-ps"
 lang: th
 ---

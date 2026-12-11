@@ -3,6 +3,10 @@ title: "จากคันถึงปลาตัวแรก: วันตก�
 date: "2020-12-25"
 description: "คู่มือภาคสนามตกปลาแบสสำหรับมือใหม่ สรุปบทเรียนจากโปร คาวามูระ โคทาโร่ (Kawamura Kotaro) ณ แหล่งน้ำคิตาอุระ ตั้งแต่การประกอบคัน ผูกเงื่อน Uni Knot การตีสายพร้อม Feathering เทคนิค Crankbait และ Downshot Rig ไปจนถึงการอ่านโครงสร้างหมายและมารยาทนักตกปลา"
 tags: ["แบส", "มือใหม่", "เทคนิค", "เหยื่อปลอม", "โปรญี่ปุ่น", "Downshot", "Crankbait", "DAIWA"]
+lure_family: ["crankbait", "soft-plastic"]
+lure_type: ["crankbait", "worm"]
+target: ["bass"]
+technique: ["finesse", "steady-retrieve"]
 author: "suradet-ps"
 lang: th
 ---

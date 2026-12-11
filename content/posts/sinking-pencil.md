@@ -3,6 +3,10 @@ title: 'เรื่องเล่าของ Sinking Pencil: จากคว�
 date: "2026-11-08"
 description: "มหากาพย์เจาะลึก 43 นาทีจากคลิปของ โอโนะ ยูคิ (Yuki Ono) ว่าด้วยวิวัฒนาการของ Sinking Pencil ตั้งแต่จุดกำเนิด Wander ปัญหาของเหยื่อไร้ลิป การให้กำเนิด Marib 78, Galva 73S, Bank 82S ไปจนถึงกลยุทธ์ Range Rotation, Lift & Fall และ Sub-surface Dog Walk"
 tags: ['ซีบาส', 'เหยื่อปลอม', 'sinking pencil', 'เทคนิค', 'โปรญี่ปุ่น']
+lure_family: ["topwater"]
+lure_type: ["pencil"]
+target: ["seabass"]
+technique: ["jerking"]
 author: "suradet-ps"
 lang: th
 ---

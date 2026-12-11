@@ -3,6 +3,10 @@ title: "MOGOT แบบถอดโครง: สองเส้นทางข�
 date: "2025-04-02"
 description: "เจาะลึก REVONIK MOGOT 68 มม. 7.5 กรัม ป๊อปเปอร์ผนังบางจากคาโตะ เซจิ ตั้งแต่แนวคิด Thin-Wall ต่อยอดจาก DotSIX, โครงสร้างถ้วยปากเจาะช่องและโพรงอากาศ, สองเส้นทางลูกตุ้ม Type Free (可変浮き) กับ Type Pop&Dog (立ち浮き) ไปจนถึงเทคนิคเก็บสายตึงก่อนกวาดสาดน้ำ"
 tags: ["MOGOT", "ป๊อปเปอร์", "REVONIK", "เทคนิค", "โปรญี่ปุ่น"]
+lure_family: ["topwater"]
+lure_type: ["popper"]
+target: ["bass"]
+technique: ["basics"]
 author: "suradet-ps"
 lang: th
 ---

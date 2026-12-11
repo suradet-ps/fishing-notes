@@ -3,6 +3,10 @@ title: "Tokyo Bay Boat Seabass: ศาสตร์หยอดจิก 80 ก�
 date: "2019-03-05"
 description: "คู่มือตกซีบาสจิกกิ้งกลางอ่าวโตเกียวกับโทโมโกะ ซากาโมโตะ ออกเรือจากท่าชินยามาชิตะ โยโกฮาม่า ตั้งแต่ชุด GRAPPLER BB B631 + OCEA CALCUTTA 200HG, ลีดเดอร์ 5 号, เมทัลจิก 80 กรัม Pink Zebra Glow ไปจนถึงเทคนิคหยอดแนวดิ่ง อ่านอาการสายตอน Fall และกรอเรียบช้าพิชิตไซส์ 59 ซม."
 tags: ["ซีบาส", "ตกปลาเรือ", "เมทัลจิก", "ซีบาสจิ๊กกิ้ง", "เทคนิค", "โปรญี่ปุ่น"]
+lure_family: ["jig"]
+lure_type: ["metal-jig"]
+target: ["seabass"]
+technique: ["steady-retrieve"]
 author: "suradet-ps"
 lang: th
 ---

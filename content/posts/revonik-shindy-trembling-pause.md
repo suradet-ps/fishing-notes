@@ -3,6 +3,10 @@ title: "SHINDY: มินโนว์ที่ \"หยุดแล้วไม�
 date: "2024-08-20"
 description: "เจาะลึก REVONIK SHINDY 110SF-M มินโนว์ 110 มม. ~15–16 กรัม จากคาโตะ เซจิ ตั้งแต่บอดี้ผนังบาง 0.8 มม. ระบบ 3 ตะขอ และลูกตุ้มครึ่งท่อติดตั้งถาวร (Fixed Half-Pipe Weight) จังหวะ Jerk + Burun ที่ \"หยุดแล้วยังสั่น\" ไปจนถึงไลน์อัป 110 และ 94 จากทริปทดสอบของฮาตะ ทาคุมะ"
 tags: ["มินโนว์", "SHINDY", "REVONIK", "เทคนิค", "โปรญี่ปุ่น"]
+lure_family: ["minnow"]
+lure_type: ["minnow"]
+target: ["bass"]
+technique: ["jerking"]
 author: "suradet-ps"
 lang: th
 ---

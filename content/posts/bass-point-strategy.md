@@ -3,6 +3,10 @@ title: 'อ่านน้ำให้เป็น: บทเรียนหา�
 date: "2021-10-22"
 description: 'เรื่องเล่าจากทริปตกแบสจากฝั่งของคาวามูระ โคทาโร่ ว่าด้วยการอ่านความเปลี่ยนแปลงของน้ำ โครงสร้าง เงา และการเลือกเหยื่อให้ตรงจุด'
 tags: ['แบส', 'เหยื่อปลอม', 'โครงสร้าง', 'มือใหม่', 'DAIWA']
+lure_family: ["spinnerbait", "soft-plastic"]
+lure_type: ["spinnerbait", "neko", "texas-rig"]
+target: ["bass"]
+technique: ["structure"]
 author: "suradet-ps"
 lang: th
 ---

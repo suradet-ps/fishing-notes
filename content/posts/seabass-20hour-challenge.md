@@ -3,6 +3,10 @@ title: '20 ชั่วโมงกับซีบาส 7 ตัว: บทเ�
 date: "2023-01-14"
 description: 'ถอดรหัสบทเรียนความทรหด 20 ชั่วโมงไร้การนอนในอ่าวโตเกียวของ โอโนะ ยูคิ (Yuki Ono) ฉลองครบรอบ 20 ปี DAIWA Morethan ตั้งแต่การอ่านกุ้งตื้นด้วย Galva 87S การแก้ปัญหาน้ำขุ่นตะกอนตีกลับ (Makiage) กลยุทธ์ตอม่อสะพาน ไปจนถึงโทรฟี่ซีบาส 76 ซม. ที่ปากแม่น้ำอารากาวะ'
 tags: ['ซีบาส', 'ทริปยาว', 'เหยื่อปลอม', 'เทคนิค', 'DAIWA']
+lure_family: ["minnow", "jig"]
+lure_type: ["minnow", "metal-jig"]
+target: ["seabass"]
+technique: ["steady-retrieve"]
 author: "suradet-ps"
 lang: th
 ---

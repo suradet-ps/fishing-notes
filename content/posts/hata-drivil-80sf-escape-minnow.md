@@ -3,6 +3,10 @@ title: "DRIVIL 80SF: มินโนว์ที่ \"หนี\" ไม่ใ�
 date: "2026-12-06"
 description: "เจาะลึกมินโนว์รุ่นที่สามของ FISH MAGNET อย่าง DRIVIL 80SF (80 มม. / 10.7 ก.) ตั้งแต่ปรัชญา \"逃がして喰わす\" ปล่อยให้หนีแล้วให้ปลากัด ลิปที่ทำหน้าที่เป็นหน่วยขับเคลื่อน ระบบลูกบอลทองเหลือง 2 ลูก ชุด DISRUPTION C68-Type1 จังหวะกรอ–กระตุก–หยุดสร้าง \"間\" ไปจนถึง 8 สีชุดแรก"
 tags: ["มินโนว์", "DRIVIL", "FISH MAGNET", "เทคนิค", "โปรญี่ปุ่น"]
+lure_family: ["minnow"]
+lure_type: ["minnow"]
+target: ["bass"]
+technique: ["dart"]
 author: "suradet-ps"
 lang: th
 ---

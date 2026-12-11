@@ -54,6 +54,10 @@ title: "Post title"
 date: "2026-11-14"
 description: "One or two sentence summary"
 tags: ["seabass", "lures", "beginner"]
+lure_family: ["minnow"]
+lure_type: ["minnow"]
+target: ["seabass"]
+technique: ["jerking"]
 author: "suradet-ps"
 lang: th
 # cover: "assets/my-cover.jpg"   # optional
@@ -66,6 +70,27 @@ Markdown content...
 - `slug` is optional - the filename is used as the slug (must match `a-z`, `0-9`, `-`)
 - Put images in `content/assets/` and reference them as `![alt](assets/name.png)`
 - Tables, task lists, and footnotes are supported via GitHub-flavored Markdown
+
+### Lure taxonomy
+
+`tags` remain free-form search keywords. The structured lure index is built
+from four optional ASCII-slug arrays:
+
+- `lure_family` - top-level family (`spoon`, `minnow`, `crankbait`,
+  `vibration`, `topwater`, `jig`, `soft-plastic`, `swimbait`, `egi`, `tenya`,
+  `spinnerbait`)
+- `lure_type` - subtype inside a family (`popper`, `pencil`, `frog`,
+  `chatterbait`, `rubber-jig`, `micro-spoon`, ...)
+- `target` - target species (`bass`, `trout`, `seabass`, `saltwater`, `squid`,
+  `tilapia`, `multi`)
+- `technique` - presentation (`countdown`, `lift-fall`, `dart`, `jerking`,
+  `steady-retrieve`, ...)
+
+The canonical slug list and Thai labels live in `src/taxonomy.rs`. The build
+fails on an unknown slug, or on a `lure_type` whose family is not listed. Every
+family gets `/lure/<family>`; `/lures` is the index. Posts without lure
+metadata (tackle, knots, casting, maintenance) simply stay out of the lure
+index.
 
 ### Covers
 
@@ -111,9 +136,10 @@ scripts/          # Cover and OG image generators (Pillow)
 src/
   content.rs      # Loads posts, picks covers, builds the TOC
   frontmatter.rs  # Frontmatter parser + validation
+  taxonomy.rs     # Canonical lure families, types, targets, techniques
   markdown.rs     # Markdown -> HTML, captions, heading anchors, video blocks
   video.rs        # Parse and validate inline video directives
-  pages/          # Home / About / Post / 404
+  pages/          # Home / Lures / Lure family / About / Post / 404
   components.rs   # Nav, Footer, cards, theme toggle
 styles/
   main.css        # Design system (light/dark)

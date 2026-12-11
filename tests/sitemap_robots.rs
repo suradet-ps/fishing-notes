@@ -14,6 +14,13 @@ fn sitemap_lists_home_about_and_every_post() {
   assert!(xml.contains("<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">"));
   assert!(xml.contains("<loc>https://suradet-ps.github.io/fishing-notes/</loc>"));
   assert!(xml.contains("<loc>https://suradet-ps.github.io/fishing-notes/about</loc>"));
+  assert!(xml.contains("<loc>https://suradet-ps.github.io/fishing-notes/lures</loc>"));
+  for family in fishing_notes::taxonomy::FAMILIES {
+    assert!(xml.contains(&format!(
+      "<loc>https://suradet-ps.github.io/fishing-notes/lure/{}</loc>",
+      family.slug
+    )));
+  }
 
   for post in posts.iter().filter(|p| !p.meta.draft) {
     let loc = format!(
@@ -34,8 +41,11 @@ fn sitemap_url_count_matches_published_posts_plus_static_pages() {
   let published = posts.iter().filter(|p| !p.meta.draft).count();
   let xml = fs::read_to_string(SITEMAP_PATH).unwrap();
 
-  // home + about + one per published post
-  assert_eq!(xml.matches("<url>").count(), published + 2);
+  // home + about + /lures + one family page per taxonomy family + one per post
+  assert_eq!(
+    xml.matches("<url>").count(),
+    published + 3 + fishing_notes::taxonomy::FAMILIES.len()
+  );
 }
 
 #[test]

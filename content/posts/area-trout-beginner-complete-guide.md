@@ -3,6 +3,10 @@ title: "Area Trout 101: คู่มือเริ่มต้นตกปล�
 date: "2021-05-14"
 description: "คู่มือฉบับสมบูรณ์สำหรับผู้เริ่มต้นตกปลาเทราต์ในบ่อจัดการ (Area Trout) โดย วาดะ โคกิ โปรสตาฟฟ์ DAIWA ตั้งแต่การเลือกชุดคัน 6 ฟุต สายไนลอน 2.5 ปอนด์ การผูกเงื่อน Uni Knot การปรับแดรก การอ่านจุดน้ำไหล และเทคนิคสปูนคู่แคร้งค์"
 tags: ["Area Trout", "มือใหม่", "ตกปลาในบ่อ", "อุปกรณ์", "สปูน", "แคร้งค์"]
+lure_family: ["spoon", "crankbait"]
+lure_type: ["spoon", "crankbait"]
+target: ["trout"]
+technique: ["basics"]
 author: "suradet-ps"
 lang: th
 ---

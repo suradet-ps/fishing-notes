@@ -3,6 +3,10 @@ title: "ทะเลสาบชูเซ็นจิยามมืด: สอ�
 date: "2026-04-23"
 description: "บทเรียนจาก Shota Jenkins ที่ทะเลสาบชูเซ็นจิ — ทำไมบิ๊กเบทต้องว่ายช้าและจมเกือบราบในชั่วโมงมืด พร้อมเซตติ้ง V-tail และ Transfer Tail ที่ปรับตามแสงและระดับน้ำ"
 tags: ["เลคเทราต์", "ทะเลสาบชูเซ็นจิ", "บิ๊กเบท", "TinyKlash", "DRT", "ตกปลาญี่ปุ่น"]
+lure_family: ["swimbait"]
+lure_type: ["hard-swimbait"]
+target: ["trout"]
+technique: ["finesse"]
 author: "suradet-ps"
 lang: th
 ---

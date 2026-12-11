@@ -154,6 +154,9 @@ pub fn Nav() -> impl IntoView {
                   <A href=crate::util::href("/")>
                       <span class="nav-link">"บทความ"</span>
                   </A>
+                  <A href=crate::util::href("/lures")>
+                      <span class="nav-link">"หมวดเหยื่อ"</span>
+                  </A>
                   <A href=crate::util::href("/about")>
                       <span class="nav-link">"เกี่ยวกับ"</span>
                   </A>

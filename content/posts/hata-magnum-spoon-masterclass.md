@@ -3,6 +3,10 @@ title: "สปูนยักษ์ 5 จังหวะ: คลาส Lift & Fa
 date: "2014-10-21"
 description: "ถอด 5 ตอนของชุดคลิป Magnum Spoon Game (2014) จากฮาตะ ทาคุมะ ที่ทะเลสาบไบวะ ตั้งแต่การอ่านฤดู ปลาฮาสุ และตำแหน่งปลาลอยบนโซนาร์ ชุดโปรโต JACKALL × SHIMANO + Scorpion 200HG สาย Red Spool 20 lb การแต่ง Assist Hook หน้า + ตะขอสามทาง #2/0 พัน Tinsel ไปจนถึงจังหวะ Lift & Fall 2–3 เมตร"
 tags: ["สปูน", "Magnum Spoon", "ลิฟต์แอนด์ฟอล", "ฮาตะ ทาคุมะ", "เทคนิค", "โปรญี่ปุ่น"]
+lure_family: ["spoon"]
+lure_type: ["magnum-spoon"]
+target: ["bass"]
+technique: ["lift-fall"]
 author: "suradet-ps"
 lang: th
 ---

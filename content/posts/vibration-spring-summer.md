@@ -3,6 +3,10 @@ title: 'ไวเบรชันที่ไม่ต้องสั่น: บ�
 date: "2026-07-03"
 description: "คู่มือเจาะลึก 39 นาทีจาก โอโนะ ยูคิ (Yuki Ono) ว่าด้วยศาสตร์การเลือกใช้เหยื่อ Metal Vibration และ Resin Vibration ในช่วงฤดูใบไม้ผลิถึงฤดูร้อน การอ่านแนวน้ำบรรจบ ความต่างระหว่าง 'ตัดน้ำ' กับ 'เกาะน้ำ' ไปจนถึงเทคนิค Lift & Fall, 3D Dart และความลับของการกรอช้าในเกมกลางคืน"
 tags: ['ซีบาส', 'ไวเบรชัน', 'เหยื่อปลอม', 'เทคนิค', 'โปรญี่ปุ่น']
+lure_family: ["vibration"]
+lure_type: ["metal-vibe"]
+target: ["seabass"]
+technique: ["lift-fall"]
 author: "suradet-ps"
 lang: th
 ---

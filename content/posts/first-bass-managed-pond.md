@@ -3,6 +3,10 @@ title: "แบสแรกของมือใหม่: 4 บทเรีย�
 date: "2021-08-27"
 description: "คู่มือตกปลาแบสเบื้องต้นในบ่อจัดการ (Kanri Tsuriba) สรุปบทเรียนจาก Miyagi Anglers Village ตั้งแต่เทคนิคคันสปินนิ่ง การคุมเหยื่อผิวน้ำ ทริคเลียนแบบปลาเหยื่อท้องถิ่น ไปจนถึงมารยาทการจับและปล่อยปลาอย่างถูกวิธี"
 tags: ["แบส", "มือใหม่", "บ่อจัดการ", "เหยื่อปลอม", "เทคนิค", "Topwater", "Catch and Release"]
+lure_family: ["topwater"]
+lure_type: ["popper", "pencil", "propbait", "wakebait"]
+target: ["bass"]
+technique: ["basics"]
 author: "suradet-ps"
 lang: th
 ---

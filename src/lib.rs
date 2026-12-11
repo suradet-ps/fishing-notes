@@ -11,5 +11,6 @@ pub mod fingerprint;
 pub mod frontmatter;
 pub mod markdown;
 pub mod site;
+pub mod taxonomy;
 pub mod video;
 pub mod xml;

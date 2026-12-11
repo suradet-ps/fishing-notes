@@ -3,6 +3,10 @@ title: 'กระดี่เหล็กจากชายฝั่ง: บท�
 date: "2021-11-21"
 description: "บทเรียนเจาะลึก 35 นาทีจาก ฮิโรเซมัน (Takeshi Hirose) ใน Shore Jigging Dojo R vol.15 ว่าด้วยการใช้กระดี่เหล็ก (Metal Vibration) ล่าปลาทะเลกลุ่มอาโอโมโนะจากเขื่อนกันคลื่น ตั้งแต่การเลียนแบบ Sayori Pattern เทคนิค 'แค่กรอ' (Maku Dake) การคุมระดับชั้นน้ำ ไปจนถึงการลงปลาบนเขื่อนสูงอย่างปลอดภัย"
 tags: ['กระดี่เหล็ก', 'metal vibration', 'ตกปลาทะเล', 'ชายฝั่ง', 'โปรญี่ปุ่น']
+lure_family: ["vibration"]
+lure_type: ["metal-vibe"]
+target: ["saltwater"]
+technique: ["steady-retrieve"]
 author: "suradet-ps"
 lang: th
 ---

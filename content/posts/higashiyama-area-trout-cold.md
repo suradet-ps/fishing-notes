@@ -3,6 +3,10 @@ title: "Area Trout หนาวจัด: สปูนลึก–B-SPARK ที
 date: "2025-04-27"
 description: "สรุปเทคนิค Area Trout จากคลิป Owner Bari #665 — อากิโกะ โทสึงะ ใช้สปูน 1.8–2.5g และ B-SPARK lift & fall, countdown หาชั้นน้ำ, อ่าน breakline, หมุนสี และวัดเบ็ดแบบนุ่มนวลในวันที่น้ำเย็นจัดที่ฮิงาชิยามะ"
 tags: ["area trout", "B-SPARK", "สปูน", "อากิโกะ โทสึงะ", "ฮิงาชิยามะ", "Owner", "เทคนิค"]
+lure_family: ["spoon", "vibration"]
+lure_type: ["spoon", "metal-vibe"]
+target: ["trout"]
+technique: ["countdown", "lift-fall"]
 author: "suradet-ps"
 lang: th
 ---

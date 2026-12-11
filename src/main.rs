@@ -14,7 +14,9 @@ use wasm_bindgen::JsCast;
 use wasm_bindgen::prelude::Closure;
 
 use components::{Footer, Nav, ThemeProvider};
-use pages::{about::About, home::Home, not_found::NotFound, post::Post};
+use pages::{
+  about::About, home::Home, lures::LureFamily, lures::Lures, not_found::NotFound, post::Post,
+};
 use util::detect_base;
 
 pub fn main() {
@@ -66,6 +68,8 @@ fn App() -> impl IntoView {
                   <Routes fallback=|| view! { <NotFound/> }>
                       <Route path=path!("/") view=Home/>
                       <Route path=path!("/about") view=About/>
+                      <Route path=path!("/lures") view=Lures/>
+                      <Route path=path!("/lure/:family") view=LureFamily/>
                       <Route path=path!("/post/:slug") view=Post/>
                   </Routes>
               </main>

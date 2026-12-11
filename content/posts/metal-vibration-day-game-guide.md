@@ -3,6 +3,10 @@ title: 'metal vibration ในเกมกลางวัน: คู่มือ
 date: "2023-07-13"
 description: 'คู่มือตกปลากะพงขาว (ซีบาส) กลางวันด้วย Metal Vibration จากคลิปของ ima โดย เฮ็มมิ เท็ตสึยะ ตั้งแต่การอ่านความลึกที่ซ่อนอยู่บนผืนน้ำเปิด เทคนิคแคสต์เหยื่อแผ่นไม่ให้ควง การกรอแบบเกาะน้ำ ไปจนถึงความลับของจุดผูกสายหน้า-หลัง'
 tags: ['ซีบาส', 'ไวเบรชัน', 'เหยื่อปลอม', 'เทคนิค', 'ima']
+lure_family: ["vibration"]
+lure_type: ["metal-vibe"]
+target: ["seabass"]
+technique: ["steady-retrieve"]
 author: "suradet-ps"
 lang: th
 ---

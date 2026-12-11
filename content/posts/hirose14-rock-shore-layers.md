@@ -3,6 +3,10 @@ title: 'กระดี่เหล็กกับโขดหิน: บทเ�
 date: "2021-11-03"
 description: 'เรื่องเล่าจากคลิป 39 นาทีของฮิโรเซมัน ว่าด้วยการแบ่งชั้นน้ำด้วยกระดี่เหล็กและ Jig Rabba ตั้งแต่เลือกเหยื่อ กรอปลาทะเล ไปจนถึงเคาะพื้นหาปลาเก๋า'
 tags: ['กระดี่เหล็ก', 'metal vibration', 'ตกปลาทะเล', 'โขดหิน', 'โปรญี่ปุ่น']
+lure_family: ["vibration"]
+lure_type: ["metal-vibe"]
+target: ["saltwater"]
+technique: ["lift-fall"]
 author: "suradet-ps"
 lang: th
 ---

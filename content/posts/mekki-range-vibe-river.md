@@ -3,6 +3,10 @@ title: 'ถ้ามีเมกกิ 99% กัด: วิธีตกด้�
 date: "2023-03-01"
 description: 'เจาะลึกเทคนิคการตกปลาเมกกิ (กะมงวัยอ่อน) ในแม่น้ำกร่อยด้วย Bassday Range Vibe 45ES จากโปรอซึสะ ตั้งแต่การโมดิฟายด์เบ็ดเดี่ยวกลับด้านเพื่อลุยหน้าดิน จังหวะทวิช 6-10 ครั้ง ไปจนถึงการปล่อยเหยื่อร่วงแบบคุมสายตึง (Tension Drop)'
 tags: ['เมกกิ', 'เหยื่อสั่น', 'ชายฝั่ง', 'เทคนิค', 'โปรญี่ปุ่น']
+lure_family: ["vibration"]
+lure_type: ["metal-vibe"]
+target: ["saltwater"]
+technique: ["lift-fall"]
 author: "suradet-ps"
 lang: th
 ---

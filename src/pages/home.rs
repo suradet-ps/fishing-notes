@@ -1,10 +1,12 @@
 use leptos::prelude::*;
 use leptos_meta::Title;
+use leptos_router::components::A;
 
 use crate::components::{FeatureStory, PostCard, TagChip};
 use crate::icons::{ArrowIcon, FishMark, SearchIcon};
 use fishing_notes::content::Post;
 use fishing_notes::site;
+use fishing_notes::taxonomy;
 
 /// Topics that make a useful entry point into the library. Tags outside this
 /// list remain searchable; the topic bar stays short on purpose.
@@ -51,6 +53,26 @@ pub fn Home() -> impl IntoView {
   let featured = posts.first().cloned();
   let topics = topic_counts(&posts);
   let topic_count = topics.len();
+  let lure_family_links = taxonomy::FAMILIES
+    .iter()
+    .filter_map(|family| {
+      let count = posts
+        .iter()
+        .filter(|p| p.meta.lure_family.iter().any(|f| f == family.slug))
+        .count();
+      (count > 0).then(|| {
+        let href = crate::util::href(&format!("/lure/{}", family.slug));
+        view! {
+            <A href=href>
+                <span class="tag-chip">
+                    {family.label}
+                    <span class="tag-count">{count}</span>
+                </span>
+            </A>
+        }
+      })
+    })
+    .collect::<Vec<_>>();
 
   let (query, set_query) = signal(String::new());
   let (active_tag, set_active_tag) = signal(None::<String>);
@@ -190,6 +212,11 @@ pub fn Home() -> impl IntoView {
                           }
                           chips
                       }}
+                  </div>
+
+                  <div class="lure-family-strip">
+                      <span class="lure-family-strip-label">"ตามประเภทเหยื่อ"</span>
+                      {lure_family_links}
                   </div>
 
                   <div class="library-meta">

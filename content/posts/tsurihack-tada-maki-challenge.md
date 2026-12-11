@@ -3,6 +3,10 @@ title: 'ห้ามกระตุก: บทเรียน "ただ巻き" จ
 date: "2021-10-06"
 description: "เจาะลึกคลิปชาเลนจ์สุดท้าทายของทีมงาน TSURIHACK TV กับกฎเหล็ก 'ห้ามขยับคันเบ็ด (No Rod Action)' อนุญาตให้ใช้เพียงเทคนิค 'แค่กรอ' (Tada-maki) ด้วยเหยื่อ 5 กลุ่ม เพื่อพิสูจน์ว่าการหมุนรอกอย่างเข้าใจระดับชั้นน้ำ สามารถสะกดปลาทะเลได้จริงหรือไม่"
 tags: ['กระดี่เหล็ก', 'metal vibration', 'ตกปลาทะเล', 'ชายฝั่ง', 'เทคนิค']
+lure_family: ["vibration"]
+lure_type: ["metal-vibe"]
+target: ["saltwater"]
+technique: ["steady-retrieve"]
 author: "suradet-ps"
 lang: th
 ---

@@ -3,6 +3,10 @@ title: "4 ตัวจาก 10 ครั้ง: บทเรียน Area Trou
 date: "2021-03-11"
 description: "สปูน แครงก์เบท และมือที่ผ่อน — ตามดูมัตสึโมโตะ ซาจิโอะ ใช้ 10 ครั้งในบ่อจอยวัลเลย์พิสูจน์ว่า Area Trout ไม่ใช่เกมแห่งโชค แต่คือการเลือกชั้นน้ำ สาย และจังหวะกรอให้ตรงกับอารมณ์ปลา"
 tags: ["Area Trout", "เทราต์", "สปูน", "แครงก์เบท", "เทคนิค", "มือใหม่", "ญี่ปุ่น", "จอยวัลเลย์"]
+lure_family: ["spoon", "crankbait"]
+lure_type: ["spoon", "crankbait"]
+target: ["trout"]
+technique: ["basics"]
 author: "suradet-ps"
 lang: th
 ---

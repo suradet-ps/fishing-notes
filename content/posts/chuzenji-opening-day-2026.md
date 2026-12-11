@@ -3,6 +3,10 @@ title: "คาสต์แรกของฤดู: ปลาเลคเทร�
 date: "2026-04-07"
 description: "เรื่องเล่าวันเปิดฤดู 2026 ที่ทะเลสาบชูเซ็นจิ — ปลาตัวแรกในคาสต์แรก เซตติ้ง S-glide ที่ไหลไปตามเบรก การไล่ระดับด้วยลิปยาว และวันที่สีของเหยื่อเปลี่ยนเกม"
 tags: ["เลคเทราต์", "ทะเลสาบชูเซ็นจิ", "TinyKlash", "บิ๊กเบท", "DRT", "ตกปลาญี่ปุ่น"]
+lure_family: ["swimbait"]
+lure_type: ["hard-swimbait"]
+target: ["trout"]
+technique: ["steady-retrieve"]
 author: "suradet-ps"
 lang: th
 ---

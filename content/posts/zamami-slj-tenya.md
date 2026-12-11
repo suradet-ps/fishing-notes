@@ -3,6 +3,10 @@ title: "ซามามิสองวัน: SLJ น้ำตื้น เท�
 date: "2022-03-29"
 description: "เรื่องเล่าทริป 2 วัน ณ เกาะซามามิ โอกินาวะ กับ SLJ น้ำตื้น 20–30 เมตร เทคนิคเท็นยะจากเรือ ไปจนถึงเท็นยะน้ำลึก 60 เมตร และการต่อสู้กับปลา GT นาน 40 นาที"
 tags: ["SLJ", "เท็นยะ", "ตกปลาจากเรือ", "โอกินาวา", "DAIWA"]
+lure_family: ["jig", "tenya"]
+lure_type: ["metal-jig", "tenya"]
+target: ["saltwater"]
+technique: ["bottom-tap"]
 author: "suradet-ps"
 lang: th
 ---

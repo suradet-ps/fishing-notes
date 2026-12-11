@@ -3,6 +3,10 @@ title: "TN ยุทธวิธีฤดูใบไม้ร่วง: ฮา�
 date: "2019-11-19"
 description: "คู่มือภาคสนาม 26 นาทีว่าด้วยกลยุทธ์ JACKALL TN ในฤดูใบไม้ร่วง ตั้งแต่การอ่านแนวโค้งอ่างเก็บน้ำ ความลับของชื่อ TN และระบบ Out Metal System การจับคู่ขนาด TN60–TN80 กับความหนาของสาย การคุมก้นน้ำด้วยจังหวะกรอ–เคาะ–หยุด–ตก ไปจนถึง Trigon และ Slim 8 และการโรเทตเสียง–สีหาคำตอบของวัน"
 tags: ["TN", "ไวเบรชัน", "ปลั๊กไวเบรชัน", "แบส", "อ่างเก็บน้ำ", "เทคนิค"]
+lure_family: ["vibration"]
+lure_type: ["metal-vibe", "lipless-crank"]
+target: ["bass"]
+technique: ["lift-fall"]
 author: "suradet-ps"
 lang: th
 ---

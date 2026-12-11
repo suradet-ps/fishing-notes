@@ -3,6 +3,10 @@ title: "คืนหนึ่งใต้สะพานโตเกียว: B
 date: "2026-02-04"
 description: "เจาะลึกเกมล่าซีบาสกลางคืน ณ แม่น้ำอารากาวะและสุมิดะ เขตอ่าวโตเกียวชั้นใน โดย โอโนะ ยูคิ (大野ゆうき) ทดสอบคันเบ็ดเรือธง DAIWA morethan BRANZINO CGS 94ML ถอดรหัสยุทธศาสตร์อ่านน้ำขึ้นน้ำลง ฟิสิกส์กริปคาร์บอน CGS และศิลปะการหย่อนเหยื่อแนวดิ่ง (Otoshikomi) ข้างตอม่อสะพาน"
 tags: ["ซีบาส", "โตเกียวเบย์", "ตกปลากลางคืน", "morethan", "BRANZINO CGS", "เทคนิค", "ญี่ปุ่น"]
+lure_family: ["minnow"]
+lure_type: ["minnow"]
+target: ["seabass"]
+technique: ["finesse"]
 author: "suradet-ps"
 lang: th
 ---

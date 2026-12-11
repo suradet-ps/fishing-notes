@@ -1,5 +1,6 @@
 use leptos::prelude::*;
 use leptos_meta::{Meta, Title};
+use leptos_router::components::A;
 use leptos_router::hooks::use_params_map;
 use wasm_bindgen::prelude::Closure;
 use wasm_bindgen::{JsCast, JsValue};
@@ -10,6 +11,7 @@ use crate::pages::not_found::NotFound;
 use crate::util::{format_date, scroll_to_top};
 use fishing_notes::content::Post;
 use fishing_notes::site;
+use fishing_notes::taxonomy;
 
 /// Individual post page, rendered from embedded markdown.
 #[component]
@@ -94,6 +96,10 @@ pub fn Post() -> impl IntoView {
                       .clone()
                       .unwrap_or_else(|| site::AUTHOR.to_string());
                   let tags = p.meta.tags.clone();
+                  let families = p.meta.lure_family.clone();
+                  let lure_types = p.meta.lure_type.clone();
+                  let targets = p.meta.target.clone();
+                  let techniques = p.meta.technique.clone();
                   let tag = primary_tag(&p);
                   let date = format_date(&p.meta.date);
                   let lang = p.meta.lang;
@@ -177,6 +183,75 @@ pub fn Post() -> impl IntoView {
                                           .map(|t| view! { <span class="tag-chip static">{t}</span> })
                                           .collect::<Vec<_>>()}
                                   </div>
+                                  {(!families.is_empty()).then(|| {
+                                      let family_chips = families
+                                          .iter()
+                                          .map(|slug| {
+                                              let href =
+                                                  crate::util::href(&format!("/lure/{slug}"));
+                                              let label = taxonomy::family_label(slug).to_string();
+                                              view! {
+                                                  <A href=href>
+                                                      <span class="tag-chip static">{label}</span>
+                                                  </A>
+                                              }
+                                          })
+                                          .collect::<Vec<_>>();
+                                      let type_chips = lure_types
+                                          .iter()
+                                          .map(|slug| {
+                                              let label = taxonomy::type_label(slug).to_string();
+                                              view! { <span class="tag-chip static">{label}</span> }
+                                          })
+                                          .collect::<Vec<_>>();
+                                      view! {
+                                          <div class="article-taxonomy">
+                                              <span class="article-footer-label">"หมวดเหยื่อ"</span>
+                                              <div class="taxonomy-chips">{family_chips}</div>
+                                              {(!type_chips.is_empty()).then(|| {
+                                                  view! {
+                                                      <div class="taxonomy-chips taxonomy-types">
+                                                          {type_chips}
+                                                      </div>
+                                                  }
+                                              })}
+                                          </div>
+                                      }
+                                  })}
+                                  {(!targets.is_empty()).then(|| {
+                                      view! {
+                                          <div class="article-taxonomy">
+                                              <span class="article-footer-label">"เป้าหมาย"</span>
+                                              <div class="taxonomy-chips">
+                                                  {targets
+                                                      .iter()
+                                                      .map(|slug| {
+                                                          let label =
+                                                              taxonomy::target_label(slug).to_string();
+                                                          view! { <span class="tag-chip static">{label}</span> }
+                                                      })
+                                                      .collect::<Vec<_>>()}
+                                              </div>
+                                          </div>
+                                      }
+                                  })}
+                                  {(!techniques.is_empty()).then(|| {
+                                      view! {
+                                          <div class="article-taxonomy">
+                                              <span class="article-footer-label">"เทคนิค"</span>
+                                              <div class="taxonomy-chips">
+                                                  {techniques
+                                                      .iter()
+                                                      .map(|slug| {
+                                                          let label =
+                                                              taxonomy::technique_label(slug).to_string();
+                                                          view! { <span class="tag-chip static">{label}</span> }
+                                                      })
+                                                      .collect::<Vec<_>>()}
+                                              </div>
+                                          </div>
+                                      }
+                                  })}
                               </aside>
                           </header>
 

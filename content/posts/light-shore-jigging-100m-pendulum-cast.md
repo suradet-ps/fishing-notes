@@ -3,6 +3,10 @@ title: "ทะลุ 100 เมตร: ไลท์ชอร์จิกตั�
 date: "2025-09-10"
 description: "ถอดรหัสการแคสต์เหยื่อไกลเกิน 100 เมตรในเกม Light Shore Jigging จากช่อง KISUKEチャンネル โดย บะจิซัง (ばーちーさん) ตั้งแต่การจัดเซ็ตคัน 10'6\" รอก 4000 สาย PE 1.5 และจิก 40 กรัม, หลักจับก้านรอก–เกี่ยวสายตื้นที่ท้องนิ้วชี้, เทคนิค Pendulum Cast ด้วยระยะ Tarashi ไกด์ฐาน, ไปจนถึงมือรองดึงด้ามและ Follow-through ไร้สายหัก"
 tags: ["ไลท์ชอร์จิก", "การตีเหยื่อ", "อุปกรณ์", "เทคนิค", "โปรญี่ปุ่น"]
+lure_family: ["jig"]
+lure_type: ["metal-jig"]
+target: ["saltwater"]
+technique: ["casting"]
 author: "suradet-ps"
 lang: th
 ---

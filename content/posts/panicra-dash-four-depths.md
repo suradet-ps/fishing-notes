@@ -3,6 +3,10 @@ title: "สี่ชั้นน้ำแห่งความตื่นตร
 date: "2025-10-01"
 description: "เจาะลึกตำราแครงก์เบทระดับตำนาน PaniCra' (Dash) ฉบับยกเครื่องใหม่ โดย ฟูจิมัตสึ โคอิจิ และ ซูซูกิ มาซาโตะ (TIMON) ถอดรหัสวิศวกรรมสี่ระดับความลึก SR (0.8m), MR (1.5m), DR (2.0m) จนถึง DDR (3.0m) พร้อมคู่มือยุทธศาสตร์พิชิต 8 สังเวียน Area Trout ทั่วญี่ปุ่น"
 tags: ["Area Trout", "PaniCra", "แครงก์เบท", "TIMON", "เทคนิค", "ญี่ปุ่น", "บ่อจัดการ", "ฟูจิมัตสึ โคอิจิ"]
+lure_family: ["crankbait"]
+lure_type: ["crankbait", "deep-crank"]
+target: ["trout"]
+technique: ["steady-retrieve"]
 author: "suradet-ps"
 lang: th
 ---

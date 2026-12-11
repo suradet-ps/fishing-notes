@@ -3,6 +3,10 @@ title: "Gravity: สปูนที่ออกแบบให้ 'ผิดจ�
 date: "2024-01-19"
 description: "ตามดูคันตะ นักพัฒนา Deep Paradox อธิบาย Gravity 1.65g ตั้งแต่แนวคิด range keep และ slide action ไปจนถึงการปรับสีและความเร็วในน้ำใสกับน้ำขุ่น พร้อมบทเรียนจากสนามจริงสองแห่ง"
 tags: ["Area Trout", "สปูน", "Gravity", "Deep Paradox", "เทคนิค", "เหยื่อปลอม", "ญี่ปุ่น", "ฮิงาชิยามะ"]
+lure_family: ["spoon"]
+lure_type: ["spoon"]
+target: ["trout"]
+technique: ["lift-fall", "slide"]
 author: "suradet-ps"
 lang: th
 ---

@@ -3,6 +3,10 @@ title: "TYGAN 70: เพนซิลตัวจิ๋วที่ยัง \"�
 date: "2025-12-18"
 description: "เจาะลึก FISH MAGNET TYGAN 70 เพนซิลเบท 70 มม. 7 กรัม รุ่นน้องเล็กที่ยังคงพลังการตีไกลระดับ \"ไทกัง\" (対岸) ตั้งแต่ปรัชญา 5 มม. step เทียบสเปก 110–90–70 ชุดเบท DISRUPTION C68 + Aldebaran DC และสปินนิ่ง จังหวะเล่นในน้ำเล็กและฤดูหนาว ไปจนถึง 8 สีชุดแรก"
 tags: ["TYGAN", "เพนซิลเบท", "FISH MAGNET", "เทคนิค", "โปรญี่ปุ่น"]
+lure_family: ["topwater"]
+lure_type: ["pencil"]
+target: ["bass"]
+technique: ["jerking"]
 author: "suradet-ps"
 lang: th
 ---

@@ -3,6 +3,10 @@ title: "β-MINNOW: เหยื่อซ่อนตะขอที่พิส�
 date: "2026-11-03"
 description: "รีวิวภาคสนาม TTT β-MINNOW จากคลิป Keita — มินน่อว์ 95mm 10g ที่ซ่อนตะขอในตัว พร้อมบทเรียนการดาร์ทใน cover, การกรอกน้ำเปิด, การปรับเวท 0.4g/1g และข้อควรระวังเรื่องตะขอเดี่ยว"
 tags: ["β-MINNOW", "TTT", "Keita", "มินน่อว์", "เหยื่อซ่อนตะขอ", "บาสฟิชชิ่ง", "รีวิว"]
+lure_family: ["minnow"]
+lure_type: ["minnow"]
+target: ["bass"]
+technique: ["dart"]
 author: "suradet-ps"
 lang: th
 ---

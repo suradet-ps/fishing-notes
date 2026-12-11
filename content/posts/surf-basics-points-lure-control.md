@@ -3,6 +3,10 @@ title: "ชายหาดไม่ได้แบน: บทเรียนอ�
 date: "2025-11-08"
 description: "คอร์สเซิร์ฟฟิชชิงภาคสนามของ DUO โดย ฮาราดะ เคียวเฮย์ และ คันโนะ อายูมิ ถอดรหัสการอ่านภูมิประเทศชายหาด ปากแม่น้ำ กระแสน้ำริป แนวเบรก เทคนิคแคสต์ปล่อยสายระดับหู และการคุมเหยื่อ 4 ตระกูล (SPRAT 140SF, Wedge 95S, Flipper 32g, Haul Shad 21g) สู่การพิชิตปลาลิ้นหมาฮิราเมะ"
 tags: ["เซิร์ฟ", "ชายหาด", "ฮิราเมะ", "DUO", "การอ่านน้ำ", "เทคนิค", "ญี่ปุ่น"]
+lure_family: ["minnow", "spoon", "soft-plastic"]
+lure_type: ["minnow", "spoon", "soft-swimbait"]
+target: ["saltwater"]
+technique: ["casting"]
 author: "suradet-ps"
 lang: th
 ---

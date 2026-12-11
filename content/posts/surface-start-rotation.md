@@ -3,6 +3,10 @@ title: "เริ่มจากผิวน้ำ: ศิลปะไล่เ�
 date: "2026-11-20"
 description: "ทริปครึ่งวันของอิโซโนะ ฮิโรยูกิ (Smith) ณ สุโซโนะ ฟิชชิงปาร์ก — บทเรียนการไล่เหยื่อแบบโรเทชันจากผิวน้ำลงสู่ก้นบ่อ ตั้งแต่ Puppet Surface, Puppet More, Caddis, Still Area T2 ไปจนถึงต้นแบบ Mertz 25mm พร้อมหลัก \"หยุดให้เป็น เปลี่ยนทีละตัวแปร และอ่านระยะให้ถูก\""
 tags: ["เทราต์", "เหยื่อปลอม", "เทคนิค", "มือใหม่", "ญี่ปุ่น", "Area Trout", "Smith"]
+lure_family: ["topwater"]
+lure_type: ["popper", "pencil"]
+target: ["trout"]
+technique: ["jerking"]
 author: "suradet-ps"
 lang: th
 ---

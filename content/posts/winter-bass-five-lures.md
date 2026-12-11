@@ -3,6 +3,10 @@ title: 'หน้าหนาวปลาไม่ไล่เหยื่อเ
 date: "2021-12-01"
 description: "คู่มือเจาะลึก 30 นาทีจากคลิปของ นามิกิ โทชินาริ (Toshinari Namiki) และ โอกะ โชว์ (Oka Sho) แห่งค่าย O.S.P ณ สระทดสอบผลิตภัณฑ์ ถอดรหัส 5 กลยุทธ์การเลือกเหยื่อหน้าหนาว ตั้งแต่สวิมเบท DoLive Shad 6 นิ้ว, แครงก์เบท Power Dunk และ Dunk ที่ว่ายช้าได้ถึง 16.5 ซม./วินาที, เมทัลไวบ์ Override ไปจนถึง DoLive Craw และ DoLive Crawler ในสภาวะปลากดหนัก"
 tags: ['แบส', 'หน้าหนาว', 'เหยื่อปลอม', 'เทคนิค', 'โปรญี่ปุ่น']
+lure_family: ["crankbait", "vibration", "soft-plastic"]
+lure_type: ["crankbait", "metal-vibe", "soft-swimbait", "craw"]
+target: ["bass"]
+technique: ["finesse"]
 author: "suradet-ps"
 lang: th
 ---

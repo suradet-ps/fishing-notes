@@ -3,6 +3,10 @@ title: "ความลับของไวเบรชัน: บทเรี�
 date: "2019-11-28"
 description: "เจาะลึกทุกชั้นของปลั๊กไวเบรชัน (Lipless Crankbait) ในบทเรียนมหาวิทยาลัยแบสจากฮาตะ ทาคุมะ และคาโตะ เซจิ ตั้งแต่ประวัติ Heddon Sonic–Rattlin' Spot–TD Vibration–JACKALL TN, กลไกเสียงและระบบ Out Metal System, สเปก TN50–TN80 ไปจนถึงการคุมก้นน้ำและลำดับการโรเทตเสียง–สี"
 tags: ["ไวเบรชัน", "ปลั๊กไวเบรชัน", "TN", "แบส", "ทฤษฎี", "โปรญี่ปุ่น"]
+lure_family: ["vibration"]
+lure_type: ["metal-vibe", "lipless-crank"]
+target: ["bass"]
+technique: ["lift-fall"]
 author: "suradet-ps"
 lang: th
 ---

@@ -3,6 +3,10 @@ title: "BASS SPOON 3 รุ่น 3 บทบาท: สปูนขนาดป
 date: "2021-09-10"
 description: "สปูนไม่ได้มีไว้แค่ตกปลาใหญ่ — ถอดบทเรียน YARIE BASS SPOON จากยามากิ คาซึโตะ ตั้งแต่ GREBE Boil Sniper 20 ก. (76 มม.) ตะขอเดี่ยวคู่, FIRST ORDER 3.6/4.5/5.4 ก. ถึง LADIA 7/10 ก. (52 มม.) พร้อมวิธีคุมชั้นน้ำ หาความเร็วกรอที่สวยที่สุด และจังหวะ Twitch กับ Breakline Lift & Fall"
 tags: ["สปูน", "BASS SPOON", "YARIE", "ยามากิ คาซึโตะ", "เทคนิค", "โปรญี่ปุ่น"]
+lure_family: ["spoon"]
+lure_type: ["spoon"]
+target: ["bass"]
+technique: ["lift-fall"]
 author: "suradet-ps"
 lang: th
 ---
