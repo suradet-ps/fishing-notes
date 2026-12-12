@@ -224,4 +224,4 @@ lang: th
 - [YouTube — 常夜灯アジング　LED灯・オレンジ灯を攻略せよ！](https://www.youtube.com/watch?v=prE9AiLHbSQ) — คลิปต้นฉบับ (DUO公式チャンネル, 2024)
 - [DUO — TETRA WORKS](https://www.duo-inc.co.jp/) — ข้อมูลสินค้าและอุปกรณ์ที่ใช้ในคลิป
 - [YouTube — 【アジング】検証！ジグヘッドの沈むスピード【保存版】](https://www.youtube.com/watch?v=eKyhBDnDfGo) — ข้อมูลเสริมเรื่องความเร็วการจมของจิ๊กหัว
-- [MAJOR CRAFT — 鯵道1G](https://www.majorcraft.co.jp/rod/ad1/light/) — ข้อมูลคันไลท์สำหรับ Ajing
+- [DUO — TETRA WORKS React 5.0](https://www.duo-inc.co.jp/product/24) — ข้อมูลคันที่ใช้ในคลิป
