@@ -33,6 +33,7 @@ COVERS: dict[str, str] = {
     "area-trout-gravity": "area-trout-gravity-cover-src.jpg",
     "area-trout-matsumoto-basics": "area-trout-matsumoto-cover-src.jpg",
     "area-trout-spoon-swamp": "area-trout-spoon-swamp-cover-src.jpg",
+    "ajing-1g-jighead-35mm-worm": "ajing-cover-src.jpg",
     "10g-shore-spoon-range": "10g-cover-src.jpg",
     "bass-69cm-magnum-spoon": "bass-69cm-magnum-spoon-cover-src.jpg",
     "bass-point-strategy": "bass-point-overhang.jpg",
@@ -114,6 +115,7 @@ LEFT_CROP: dict[str, float] = {
 # caption without cutting the subject. The value shifts the crop window.
 TOP_OFFSET: dict[str, int] = {
     "area-trout-beginner-complete-guide": 45,
+    "ajing-1g-jighead-35mm-worm": -116,
     "10g-shore-spoon-range": 84,
     "area-trout-matsumoto-basics": -30,
     "beta-minnow-hidden-hook": -116,
