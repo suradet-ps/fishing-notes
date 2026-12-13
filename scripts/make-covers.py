@@ -72,6 +72,7 @@ COVERS: dict[str, str] = {
     "ajing-zero-beginner-guide": "ajing-zero-cover-src.jpg",
     "ajing-range-action-pause": "ajing-range-action-pause-cover-src.jpg",
     "ajing-mt-fall-big-aji": "ajing-mt-fall-big-aji-cover-src.jpg",
+    "ajing-jighead-selection-4-tips": "ajing-jighead-selection-cover-aji-src.jpg",
     "namiki-6-essentials": "namiki-big-fish.jpg",
     "ono-casting-clinic": "ono-casting-crowd.jpg",
     "popper-lily-pad-pond": "popper-pond-catch.jpg",
