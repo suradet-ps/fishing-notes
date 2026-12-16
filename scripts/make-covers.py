@@ -78,6 +78,7 @@ COVERS: dict[str, str] = {
     "tilapia-topwater-ajing": "tilapia-topwater-cover-catch-src.jpg",
     "river-jighead-wacky-tilapia": "river-wacky-cover-tackle-src.jpg",
     "rintaco-1day-10-species": "rintaco-1day-cover-src.jpg",
+    "hatatakuma-ehime-no-plan": "hatatakuma-ehime-cover-src.jpg",
     "namiki-6-essentials": "namiki-big-fish.jpg",
     "ono-casting-clinic": "ono-casting-crowd.jpg",
     "popper-lily-pad-pond": "popper-pond-catch.jpg",
@@ -116,6 +117,7 @@ COVERS: dict[str, str] = {
 # the cinematic crop. The value is the fraction removed from the left edge.
 LEFT_CROP: dict[str, float] = {
     "daiwa-silver-creek-stream": 0.06,
+    "hatatakuma-ehime-no-plan": 0.15,
     "hata-drivil-80sf-escape-minnow": 0.06,
     "murata-baitcasting": 0.22,
     "murata-spinning-casting": 0.22,
@@ -149,6 +151,7 @@ TOP_OFFSET: dict[str, int] = {
     "rivanyoro-feet-bite": -34,
     "river-mouth-ajing": 45,
     "rintaco-1day-10-species": -6,
+    "hatatakuma-ehime-no-plan": 30,
     "snag-removal-azusa": -76,
     "spoon-paint-spray-can": -116,
     "ueno-kanna-winter-hakosuchi": -55,
