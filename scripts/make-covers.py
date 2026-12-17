@@ -40,6 +40,7 @@ COVERS: dict[str, str] = {
     "bass-point-strategy": "bass-point-overhang.jpg",
     "beta-minnow-hidden-hook": "beta-cover-src.jpg",
     "buttobi-spoon-shore-tuning": "buttobi-cover-src.jpg",
+    "canta-shittori-maki-spoon": "canta-cover-src.jpg",
     "chuzenji-opening-day-2026": "chuzenji-opening-day-first-fish.jpg",
     "chuzenji-bottomtap-spooning": "chuzenji-bottomtap-cover-src.jpg",
     "chuzenji-tinyklash-dark-hours": "chuzenji-opening.jpg",
