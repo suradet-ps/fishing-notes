@@ -101,6 +101,7 @@ COVERS: dict[str, str] = {
     "spoon-five-techniques": "spoon-five-seasons.jpg",
     "spoon-paint-spray-can": "spray-cover-src.jpg",
     "surface-start-rotation": "surface-start-rotation-strike.jpg",
+    "sugiyama-daigo-vertical-spooning": "sugi-bung-cover-src.jpg",
     "tenya-madai": "tenya-big-fish.jpg",
     "tilapia-popper-koz": "tilapia-koz-fight.jpg",
     "tilapia-territory-okinawa": "tilapia-tb-catch.jpg",
