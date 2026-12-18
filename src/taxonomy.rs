@@ -43,7 +43,7 @@ pub const FAMILIES: &[Family] = &[
   },
   Family {
     slug: "minnow",
-    label: "มินน่อว์",
+    label: "มินโนว์",
     blurb: "เหยื่อปลาว่ายทรงเรียว ใช้ได้ทั้งดาร์ท กรอ และหยุดนิ่ง",
   },
   Family {
@@ -121,7 +121,7 @@ pub const TYPES: &[LureType] = &[
   },
   LureType {
     slug: "minnow",
-    label: "มินน่อว์",
+    label: "มินโนว์",
     family: "minnow",
   },
   LureType {
@@ -146,7 +146,7 @@ pub const TYPES: &[LureType] = &[
   },
   LureType {
     slug: "sinking-minnow",
-    label: "มินน่อว์จม",
+    label: "มินโนว์จม",
     family: "minnow",
   },
   LureType {
