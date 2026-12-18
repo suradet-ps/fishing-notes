@@ -112,6 +112,7 @@ COVERS: dict[str, str] = {
     "ueno-kanna-winter-hakosuchi": "hakosuchi-biha.jpg",
     "vibration-spring-summer": "vibration-ono-lineup.jpg",
     "yamaki-bass-spoon": "yamaki-bass-spoon-cover-src.jpg",
+    "yamaken-river-spoon-basics": "yamaken-spoon-cover-src.jpg",
     "zamami-slj-tenya": "zamami-gt.jpg",
 }
 
