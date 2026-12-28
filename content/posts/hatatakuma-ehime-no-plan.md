@@ -1,7 +1,7 @@
 ---
-title: "巻いて、落として、待つ: NO PLAN เอฮิเมะสองวันของทากุมะ ฮาตะ"
+title: "สองวันตกปลาแบสที่เอฮิเมะแบบไม่มีแผน"
 date: "2022-12-28"
-description: "ทริปส่งท้ายซีรีส์ 俺達。NOプラン ในจังหวัดเอฮิเมะ — วันแรกกับเขื่อนทามากาวะและบ่อธรรมชาติหลายแห่ง เริ่มจาก Mid Stroll ผ่าน Free Carolina, Power Finesse, Jeublu, Dead Slowler, Chubble SR, Dawn ไปจนถึง Drift Crab และ Mid Stroll บนคันเบต; วันที่สองกับโจทย์ 'การตกหน้าดิน' ที่เขื่อนโนมูระ จนได้ปลาแบสราว 55 ซม. หนักเกิน 2 กก. สองตัวติดกัน พร้อมบทเรียนจังหวะร่วงอิสระ การคุมสาย ฮุกเซ็ตสองจังหวะ และวิธีสะบัดแก้ติดตอ"
+description: "ทริปตกปลาแบสสองวันในจังหวัดเอฮิเมะ ตั้งแต่อ่างเก็บน้ำน้ำใสและบ่อธรรมชาติ ไปจนถึงการตกหน้าดินจนได้ปลาตัวใหญ่สองตัว"
 tags: ["แบส", "Bass", "JACKALL", "SHIMANO", "ZAPPU", "ทากุมะ ฮาตะ", "NO PLAN", "เอฮิเมะ", "เทคนิค", "การตกหน้าดิน"]
 lure_family: ["soft-plastic", "vibration", "crankbait", "spinnerbait", "jig"]
 lure_type: ["worm", "soft-swimbait", "metal-vibe", "blade-bait", "crankbait", "spinnerbait", "rubber-jig"]

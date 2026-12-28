@@ -1,7 +1,7 @@
 ---
-title: "Kansai Reservoir & Lake Strategy: 3 โปรบาส DAIWA เปิดกลยุทธ์และนวัตกรรมปี 2026"
+title: "กลยุทธ์ตกปลาแบสในแหล่งน้ำคันไซปี 2569"
 date: "2026-02-27"
-description: "รายงานเจาะลึกจากเวทีใหญ่ DAIWA ในงาน Fishing Show Osaka 2026 — คาวามูระ โคทาโร่, โอริคาเนะ คาซึกิ และ ซาซากิ คัตสึยะ ถอดรหัสอ่างเก็บน้ำและแม่น้ำคันไซ หน้าต่างปลา 60 ซม. ต้นฤดูใบไม้ผลิ พร้อมเปิดตัว STEEZ SV LIGHT TW, Shore Competition, Black Label และ QUAD PHOSE"
+description: "สรุปเวทีเสวนาของนักตกปลาแบสสามคน ตั้งแต่ยุทธวิธีในอ่างเก็บน้ำและแม่น้ำคันไซ ไปจนถึงอุปกรณ์รุ่นใหม่ที่เปิดตัวในงาน"
 tags: ["แบส", "อ่างเก็บน้ำ", "คันไซ", "DAIWA", "STEEZ", "Fishing Show Osaka"]
 author: "suradet-ps"
 lang: th
