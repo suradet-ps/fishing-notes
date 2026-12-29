@@ -41,7 +41,6 @@ COVERS: dict[str, str] = {
     "beta-minnow-hidden-hook": "beta-cover-src.jpg",
     "buttobi-spoon-shore-tuning": "buttobi-cover-src.jpg",
     "canta-shittori-maki-spoon": "canta-cover-src.jpg",
-    "chuzenji-tinyklash-dark-hours": "chuzenji-opening.jpg",
     "chuzenji-x9-resolution": "varivas19-lake.jpg",
     "daiwa-silver-creek-stream": "stream-cover.jpg",
     "drift-spin-slide-spoon-guide": "drift-spin-cover-src.jpg",
