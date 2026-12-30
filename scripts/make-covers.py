@@ -41,7 +41,6 @@ COVERS: dict[str, str] = {
     "beta-minnow-hidden-hook": "beta-cover-src.jpg",
     "buttobi-spoon-shore-tuning": "buttobi-cover-src.jpg",
     "canta-shittori-maki-spoon": "canta-cover-src.jpg",
-    "daiwa-silver-creek-stream": "stream-cover.jpg",
     "drift-spin-slide-spoon-guide": "drift-spin-cover-src.jpg",
     "eging-basics": "eging-basics-cast.jpg",
     "eging-beginner": "eging-beginner-cast.jpg",
@@ -116,7 +115,6 @@ COVERS: dict[str, str] = {
 # Frames with a channel bug or title card on the left can trim it away before
 # the cinematic crop. The value is the fraction removed from the left edge.
 LEFT_CROP: dict[str, float] = {
-    "daiwa-silver-creek-stream": 0.06,
     "hatatakuma-ehime-no-plan": 0.15,
     "hata-drivil-80sf-escape-minnow": 0.06,
     "murata-baitcasting": 0.22,
