@@ -41,7 +41,6 @@ COVERS: dict[str, str] = {
     "beta-minnow-hidden-hook": "beta-cover-src.jpg",
     "buttobi-spoon-shore-tuning": "buttobi-cover-src.jpg",
     "canta-shittori-maki-spoon": "canta-cover-src.jpg",
-    "drift-spin-slide-spoon-guide": "drift-spin-cover-src.jpg",
     "eging-basics": "eging-basics-cast.jpg",
     "eging-beginner": "eging-beginner-cast.jpg",
     "eging-casting": "eging-casting-cast.jpg",
