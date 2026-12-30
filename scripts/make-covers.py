@@ -41,7 +41,6 @@ COVERS: dict[str, str] = {
     "beta-minnow-hidden-hook": "beta-cover-src.jpg",
     "buttobi-spoon-shore-tuning": "buttobi-cover-src.jpg",
     "canta-shittori-maki-spoon": "canta-cover-src.jpg",
-    "eging-beginner": "eging-beginner-cast.jpg",
     "eging-casting": "eging-casting-cast.jpg",
     "fuefuki-snow-stream-minnowing": "fuefuki-cover-src.jpg",
     "genkai-otoshikomi": "genkai-opening.jpg",
