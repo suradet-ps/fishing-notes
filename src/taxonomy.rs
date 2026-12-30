@@ -48,7 +48,7 @@ pub const FAMILIES: &[Family] = &[
   },
   Family {
     slug: "crankbait",
-    label: "แคร้งค์เบท",
+    label: "แครงก์เบท",
     blurb: "เหยื่อปากยาวที่กรอแล้วดำลงตามความลึกที่ออกแบบไว้",
   },
   Family {
@@ -59,12 +59,12 @@ pub const FAMILIES: &[Family] = &[
   Family {
     slug: "topwater",
     label: "เหยื่อผิวน้ำ",
-    blurb: "เหยื่อที่ทำงานบนผิวน้ำ ทั้งป๊อปเปอร์ เพนซิล กบ และอื่น ๆ",
+    blurb: "เหยื่อที่ทำงานบนผิวน้ำ ทั้งป็อปเปอร์ เพนซิล กบ และอื่น ๆ",
   },
   Family {
     slug: "jig",
     label: "จิก",
-    blurb: "เหยื่อหัวหนักสำหรับตกพื้นและโครงสร้าง ทั้งจิกโลหะและจิกยาง",
+    blurb: "เหยื่อหัวหนักสำหรับตกพื้นและโครงสร้าง ทั้งจิกโลหะและรับเบอร์จิ๊ก",
   },
   Family {
     slug: "soft-plastic",
@@ -131,7 +131,7 @@ pub const TYPES: &[LureType] = &[
   },
   LureType {
     slug: "twitchbait",
-    label: "ทวิชเบท",
+    label: "ทวิตช์เบท",
     family: "minnow",
   },
   LureType {
@@ -151,17 +151,17 @@ pub const TYPES: &[LureType] = &[
   },
   LureType {
     slug: "crankbait",
-    label: "แคร้งค์เบท",
+    label: "แครงก์เบท",
     family: "crankbait",
   },
   LureType {
     slug: "shallow-crank",
-    label: "แคร้งค์ตื้น",
+    label: "แครงก์ตื้น",
     family: "crankbait",
   },
   LureType {
     slug: "deep-crank",
-    label: "แคร้งค์ลึก",
+    label: "แครงก์ลึก",
     family: "crankbait",
   },
   LureType {
@@ -176,7 +176,7 @@ pub const TYPES: &[LureType] = &[
   },
   LureType {
     slug: "lipless-crank",
-    label: "ไลเพลสแคร้งค์",
+    label: "ไลเพลสแครงก์",
     family: "vibration",
   },
   LureType {
@@ -186,7 +186,7 @@ pub const TYPES: &[LureType] = &[
   },
   LureType {
     slug: "popper",
-    label: "ป๊อปเปอร์",
+    label: "ป็อปเปอร์",
     family: "topwater",
   },
   LureType {
@@ -221,7 +221,7 @@ pub const TYPES: &[LureType] = &[
   },
   LureType {
     slug: "rubber-jig",
-    label: "จิกยาง",
+    label: "รับเบอร์จิ๊ก",
     family: "jig",
   },
   LureType {
@@ -236,7 +236,7 @@ pub const TYPES: &[LureType] = &[
   },
   LureType {
     slug: "chatterbait",
-    label: "ชัตเตอร์เบท",
+    label: "แชตเตอร์เบท",
     family: "jig",
   },
   LureType {
@@ -296,7 +296,7 @@ pub const TYPES: &[LureType] = &[
   },
   LureType {
     slug: "tairaba",
-    label: "ไทระบะ",
+    label: "ไทรับบะ",
     family: "tenya",
   },
   LureType {
