@@ -102,7 +102,6 @@ COVERS: dict[str, str] = {
     "tsurihack-tada-maki-challenge": "tsurihack-sunset.jpg",
     "ueno-kanna-winter-hakosuchi": "hakosuchi-biha.jpg",
     "vibration-spring-summer": "vibration-ono-lineup.jpg",
-    "yamaken-river-spoon-basics": "yamaken-spoon-cover-src.jpg",
     "zamami-slj-tenya": "zamami-gt.jpg",
 }
 
