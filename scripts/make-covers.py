@@ -75,7 +75,6 @@ COVERS: dict[str, str] = {
     "namiki-6-essentials": "namiki-big-fish.jpg",
     "ono-casting-clinic": "ono-casting-crowd.jpg",
     "popper-lily-pad-pond": "popper-pond-catch.jpg",
-    "real-steel-steel-upper": "onuma-catch.jpg",
     "revonik-mogot-anatomy": "mogot-opening.jpg",
     "revonik-saramoa-just-right": "saramoa-lure.jpg",
     "revonik-shindy-trembling-pause": "shindy-catch.jpg",
