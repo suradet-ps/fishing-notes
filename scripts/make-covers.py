@@ -82,7 +82,6 @@ COVERS: dict[str, str] = {
     "sai-river-autumn-trout": "sai-opening.jpg",
     "saltwater-spoon-shore": "saltwater-spoon-catch.jpg",
     "seabass-20hour-challenge": "seabass-20h-night-fish.jpg",
-    "seabass-bachi-nuke": "seabass-bachi-overhead.jpg",
     "seabass-preparation": "seabass-prep-lures.jpg",
     "shore-metal-vibration": "shore-vibration-cast.jpg",
     "snag-removal-azusa": "snag-cover-src.jpg",
