@@ -89,7 +89,6 @@ COVERS: dict[str, str] = {
     "shore-metal-vibration": "shore-vibration-cast.jpg",
     "snag-removal-azusa": "snag-cover-src.jpg",
     "spoon-five-techniques": "spoon-five-seasons.jpg",
-    "spoon-paint-spray-can": "spray-cover-src.jpg",
     "surface-start-rotation": "surface-start-rotation-strike.jpg",
     "surf-basics-points-lure-control": "surf-basics-cover-src.jpg",
     "sugiyama-daigo-vertical-spooning": "sugi-bung-cover-src.jpg",
@@ -144,7 +143,6 @@ TOP_OFFSET: dict[str, int] = {
     "rintaco-1day-10-species": -6,
     "hatatakuma-ehime-no-plan": 30,
     "snag-removal-azusa": -76,
-    "spoon-paint-spray-can": -116,
     "ueno-kanna-winter-hakosuchi": -55,
     "zamami-slj-tenya": -33,
 }
