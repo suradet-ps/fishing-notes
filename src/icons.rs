@@ -1,23 +1,20 @@
 use leptos::prelude::*;
 
-/// Fishing Notes mark: a hook and a quiet wave.
+/// Fishing Notes master mark: a faceted rose ribbon drawn from four polygons.
 #[component]
-pub fn FishMark() -> impl IntoView {
+pub fn BrandMark() -> impl IntoView {
   view! {
       <svg
-          viewBox="0 0 24 24"
-          width="1.2em"
-          height="1.2em"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.6"
-          stroke-linecap="round"
-          stroke-linejoin="round"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="32 62 170 144"
+          width="1.18em"
+          height="1em"
           aria-hidden="true"
       >
-          <path d="M14 3v8a5 5 0 1 1-10 0"/>
-          <path d="M14 3l3.2 2.1L14 7.2"/>
-          <path d="M3 19c3-2 6-2 9 0s6 2 9 0"/>
+          <polygon points="132,120 198,66 198,98 152,136" fill="#be123c" />
+          <polygon points="36,120 112,172 198,104 198,136 112,202 36,148" fill="#f43f5e" />
+          <polygon points="36,120 112,66 198,136 198,168 112,96 36,148" fill="#fb7185" />
+          <polygon points="36,120 68,98 68,126 36,148" fill="#ffe4e6" />
       </svg>
   }
 }

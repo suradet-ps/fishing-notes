@@ -2,7 +2,7 @@ use leptos::either::Either;
 use leptos::prelude::*;
 use leptos_router::components::A;
 
-use crate::icons::{ArrowIcon, FishMark, MoonIcon, SunIcon};
+use crate::icons::{ArrowIcon, BrandMark, MoonIcon, SunIcon};
 use crate::util::{Theme, apply_theme, load_theme, save_theme};
 use fishing_notes::content::Post;
 use fishing_notes::frontmatter::Lang;
@@ -141,9 +141,9 @@ pub fn Nav() -> impl IntoView {
       <header class="site-header">
           <a class="skip-link" href="#main">"Skip to content"</a>
           <div class="container nav-inner">
-              <A href=crate::util::href("/")>
+              <A href=crate::util::href("/") attr:aria-label=site::TITLE>
                   <span class="brand">
-                      <span class="brand-mark"><FishMark/></span>
+                      <span class="brand-mark"><BrandMark/></span>
                       <span class="brand-text">
                           <span class="brand-name">{site::TITLE}</span>
                           <span class="brand-sub">"FIELD NOTES FROM JAPAN"</span>
@@ -178,7 +178,7 @@ pub fn Footer() -> impl IntoView {
       <footer class="site-footer">
           <div class="container footer-grid">
               <div class="footer-brand">
-                  <span class="footer-mark"><FishMark/></span>
+                  <span class="footer-mark"><BrandMark/></span>
                   <p class="footer-title">{site::TITLE}</p>
                   <p class="footer-tagline">{site::TAGLINE}</p>
               </div>

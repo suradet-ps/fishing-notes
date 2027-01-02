@@ -3,7 +3,7 @@ use leptos_meta::Title;
 use leptos_router::components::A;
 
 use crate::components::{FeatureStory, PostCard, TagChip};
-use crate::icons::{ArrowIcon, FishMark, SearchIcon};
+use crate::icons::{ArrowIcon, BrandMark, SearchIcon};
 use fishing_notes::content::Post;
 use fishing_notes::site;
 use fishing_notes::taxonomy;
@@ -149,7 +149,7 @@ pub fn Home() -> impl IntoView {
                                   <span>"หัวข้อให้สำรวจ"</span>
                               </div>
                               <div class="hero-fact hero-fact-mark" aria-hidden="true">
-                                  <FishMark/>
+                                  <BrandMark/>
                               </div>
                           </div>
                       </div>
@@ -265,7 +265,7 @@ pub fn Home() -> impl IntoView {
                       }
                   }>
                       <div class="empty-state">
-                          <span class="empty-mark"><FishMark/></span>
+                          <span class="empty-mark"><BrandMark/></span>
                           <p class="empty-title">"ยังไม่พบเรื่องที่ตรงกับคำค้น"</p>
                           <p class="empty-sub">"ลองใช้คำสั้นลง หรือเลือกหัวข้อด้านบน"</p>
                       </div>

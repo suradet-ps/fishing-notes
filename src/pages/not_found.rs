@@ -2,7 +2,7 @@ use leptos::prelude::*;
 use leptos_meta::Title;
 use leptos_router::components::A;
 
-use crate::icons::FishMark;
+use crate::icons::BrandMark;
 use fishing_notes::site;
 
 /// 404 / post-not-found fallback.
@@ -12,7 +12,7 @@ pub fn NotFound() -> impl IntoView {
       <div class="container notfound">
           <Title text=format!("ไม่พบหน้า · {}", site::TITLE)/>
           <div class="notfound-inner">
-              <span class="notfound-mark"><FishMark/></span>
+              <span class="notfound-mark"><BrandMark/></span>
               <p class="eyebrow">"404 · LOST THE FISH"</p>
               <h1 class="notfound-title">"หลุดเบ็ด"</h1>
               <p class="notfound-sub">
