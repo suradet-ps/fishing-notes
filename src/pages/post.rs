@@ -332,23 +332,13 @@ fn scroll_to_fragment() {
   let id = hash.trim_start_matches('#');
   if !id.is_empty()
     && let Some(document) = window.document()
-    && let Some(element) = find_fragment(&document, id)
+    && let Some(element) = crate::util::find_fragment(&document, id)
   {
     crate::util::clear_pending_restore();
     element.scroll_into_view();
     return;
   }
   crate::util::restore_or_top();
-}
-
-/// Resolve a literal fragment id, then its percent-decoded form.
-fn find_fragment(document: &web_sys::Document, id: &str) -> Option<web_sys::Element> {
-  document.get_element_by_id(id).or_else(|| {
-    js_sys::decode_uri_component(id)
-      .ok()
-      .and_then(|decoded| decoded.as_string())
-      .and_then(|decoded| document.get_element_by_id(&decoded))
-  })
 }
 
 /// Mount live demo components into any `.demo-slot` elements left by the

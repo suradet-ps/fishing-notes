@@ -1,12 +1,85 @@
-use std::cell::{Cell, RefCell};
+use std::cell::RefCell;
 use std::collections::HashMap;
 
 use wasm_bindgen::JsCast;
-use web_sys::{Document, Storage, window};
+use web_sys::{Document, Location, Storage, window};
+
+#[derive(Debug, PartialEq)]
+enum PendingScroll {
+  Position(f64),
+  Fragment(String),
+}
 
 thread_local! {
   static SCROLL_POSITIONS: RefCell<HashMap<String, f64>> = RefCell::new(HashMap::new());
-  static PENDING_RESTORE: Cell<Option<f64>> = const { Cell::new(None) };
+  static PENDING_SCROLL: RefCell<Option<PendingScroll>> = const { RefCell::new(None) };
+}
+
+/// Decide what a history traversal should scroll to: a fragment target wins
+/// over any remembered offset, because the reader chose a specific heading.
+fn pending_scroll_for(hash: &str, saved: Option<f64>) -> Option<PendingScroll> {
+  if hash.is_empty() {
+    saved.map(PendingScroll::Position)
+  } else {
+    Some(PendingScroll::Fragment(
+      hash.trim_start_matches('#').to_string(),
+    ))
+  }
+}
+
+/// Resolve a literal fragment id, then its percent-decoded form.
+pub fn find_fragment(document: &Document, id: &str) -> Option<web_sys::Element> {
+  document.get_element_by_id(id).or_else(|| {
+    js_sys::decode_uri_component(id)
+      .ok()
+      .and_then(|decoded| decoded.as_string())
+      .and_then(|decoded| document.get_element_by_id(&decoded))
+  })
+}
+
+fn scroll_window_to(y: f64) {
+  if let Some(window) = window() {
+    window.scroll_to_with_x_and_y(0.0, y);
+  }
+}
+
+fn scroll_to_fragment_id(id: &str) -> bool {
+  let Some(document) = window().and_then(|w| w.document()) else {
+    return false;
+  };
+  let Some(element) = find_fragment(&document, id) else {
+    return false;
+  };
+  element.scroll_into_view();
+  true
+}
+
+fn take_pending_scroll() -> Option<PendingScroll> {
+  PENDING_SCROLL.with(|pending| pending.borrow_mut().take())
+}
+
+/// Apply a pending history scroll. Returns `true` when it handled the scroll.
+fn apply_pending_scroll() -> bool {
+  match take_pending_scroll() {
+    Some(PendingScroll::Position(y)) => {
+      scroll_window_to(y);
+      true
+    }
+    Some(PendingScroll::Fragment(id)) => scroll_to_fragment_id(&id),
+    None => false,
+  }
+}
+
+/// Key scroll positions by the full location, including the fragment. An
+/// in-article TOC jump (`#section-5`) must keep its own reading position
+/// without overwriting the position of the plain article URL.
+fn location_key(location: &Location) -> String {
+  format!(
+    "{}{}{}",
+    location.pathname().unwrap_or_default(),
+    location.search().unwrap_or_default(),
+    location.hash().unwrap_or_default()
+  )
 }
 
 /// Remember the current page's scroll position for Back/Forward restoration.
@@ -14,55 +87,52 @@ pub fn save_scroll_position() {
   let Some(window) = window() else {
     return;
   };
-  let path = window.location().pathname().unwrap_or_default();
+  let key = location_key(&window.location());
   let y = window.scroll_y().unwrap_or(0.0);
   SCROLL_POSITIONS.with(|positions| {
-    positions.borrow_mut().insert(path, y);
+    positions.borrow_mut().insert(key, y);
   });
 }
 
 /// Capture the target page's last position when a history traversal starts.
 pub fn mark_history_navigation() {
   let Some(window) = window() else {
+    PENDING_SCROLL.with(|pending| *pending.borrow_mut() = None);
     return;
   };
-  let path = window.location().pathname().unwrap_or_default();
-  let y = SCROLL_POSITIONS.with(|positions| positions.borrow().get(&path).copied());
-  PENDING_RESTORE.set(y);
+  let location = window.location();
+  let hash = location.hash().unwrap_or_default();
+  let saved = if hash.is_empty() {
+    let key = location_key(&location);
+    SCROLL_POSITIONS.with(|positions| positions.borrow().get(&key).copied())
+  } else {
+    None
+  };
+  let pending = pending_scroll_for(&hash, saved);
+  PENDING_SCROLL.with(|slot| *slot.borrow_mut() = pending);
 }
 
 /// Restore a pending history position, or start a new page at the top.
 pub fn restore_or_top() {
-  let Some(window) = window() else {
-    return;
-  };
-  if let Some(y) = PENDING_RESTORE.take() {
-    window.scroll_to_with_x_and_y(0.0, y);
-  } else {
-    window.scroll_to_with_x_and_y(0.0, 0.0);
+  if !apply_pending_scroll() {
+    scroll_window_to(0.0);
   }
 }
 
 /// A fragment navigation already chose its target; drop any pending restore.
 pub fn clear_pending_restore() {
-  PENDING_RESTORE.set(None);
+  PENDING_SCROLL.with(|pending| pending.borrow_mut().take());
 }
 
 /// Scroll the current document back to its very top. Used by article
 /// "back to top" links so SPA hash navigation cannot leave the page in place.
 pub fn scroll_to_top() {
-  if let Some(window) = window() {
-    window.scroll_to_with_x_and_y(0.0, 0.0);
-  }
+  scroll_window_to(0.0);
 }
 
 /// Fallback for a popstate that happens before the new view has mounted.
 pub fn restore_after_history_navigation() {
-  if let Some(y) = PENDING_RESTORE.take()
-    && let Some(window) = window()
-  {
-    window.scroll_to_with_x_and_y(0.0, y);
-  }
+  let _ = apply_pending_scroll();
 }
 
 /// Let the app own scroll restoration so SPA views restore the position of
@@ -280,7 +350,20 @@ pub fn document() -> Option<Document> {
 
 #[cfg(test)]
 mod tests {
-  use super::reading_progress;
+  use super::{PendingScroll, pending_scroll_for, reading_progress};
+
+  #[test]
+  fn fragment_targets_win_over_saved_offsets() {
+    assert_eq!(
+      pending_scroll_for("#section-5", Some(400.0)),
+      Some(PendingScroll::Fragment("section-5".to_string()))
+    );
+    assert_eq!(
+      pending_scroll_for("", Some(400.0)),
+      Some(PendingScroll::Position(400.0))
+    );
+    assert_eq!(pending_scroll_for("", None), None);
+  }
 
   #[test]
   fn progress_tracks_the_article_bounds() {
